@@ -6,7 +6,6 @@ import { Link } from "wouter";
 import heroImg from "@/assets/images/hero-montaje.jpg";
 import socialesImg from "@/assets/images/sociales-mariachi.jpg";
 import corpImg1 from "@/assets/images/corporativo-hyundai.jpg";
-import corpImg2 from "@/assets/images/corporativo-suzuki.jpg";
 import veronicaImg from "@/assets/images/veronica-portrait.jpg";
 import introImg1 from "@/assets/images/intro-montaje-bar.jpg";
 import introImg2 from "@/assets/images/intro-cena.jpg";
@@ -187,9 +186,8 @@ export default function Home() {
 
           {/* Bloque Corporativos */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            <div className="overflow-hidden aspect-[4/5] md:aspect-square grid grid-cols-2 gap-2">
+            <div className="overflow-hidden aspect-[4/5] md:aspect-square">
               <img src={corpImg1} alt="Montaje evento empresarial" className="w-full h-full object-cover" loading="lazy" />
-              <img src={corpImg2} alt="Detalle evento corporativo" className="w-full h-full object-cover" loading="lazy" />
             </div>
             <div className="pl-0 md:pl-8">
               <h3 className="text-2xl md:text-3xl font-serif mb-6">Eventos empresariales, congresos y encuentros profesionales.</h3>
