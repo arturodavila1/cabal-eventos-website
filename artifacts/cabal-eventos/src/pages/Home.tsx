@@ -28,7 +28,6 @@ export default function Home() {
     { src: g6, alt: "Mesa larga bajo carpa blanca con ambientación floral" },
     { src: g5, alt: "Cócteles y servicio de bebidas durante un evento" },
     { src: g11, alt: "Producción de iluminación y montaje para un evento nocturno" },
-    { src: corpImg2, alt: "Evento institucional en espacio corporativo" },
   ];
 
   return (
