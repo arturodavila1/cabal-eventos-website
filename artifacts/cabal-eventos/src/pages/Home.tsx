@@ -8,18 +8,28 @@ import socialesImg from "@/assets/images/sociales-mariachi.jpg";
 import corpImg1 from "@/assets/images/corporativo-hyundai.jpg";
 import corpImg2 from "@/assets/images/corporativo-suzuki.jpg";
 import veronicaImg from "@/assets/images/veronica-portrait.jpg";
+import introImg1 from "@/assets/images/intro-montaje-bar.jpg";
+import introImg2 from "@/assets/images/intro-cena.jpg";
 
 import g1 from "@/assets/images/gallery-1-terracota.jpg";
 import g2 from "@/assets/images/gallery-2-floral-centro.jpg";
-import g3 from "@/assets/images/gallery-3-floral-vase.jpg";
-import g4 from "@/assets/images/gallery-4-mesa-terracota.jpg";
 import g5 from "@/assets/images/gallery-5-cocktail.jpg";
 import g6 from "@/assets/images/gallery-6-carpa-blanca.jpg";
-import g7 from "@/assets/images/gallery-7-ceremonia-bn.jpg";
-import g8 from "@/assets/images/gallery-8-yeehaw.jpg";
+import g9 from "@/assets/images/gallery-9-beso-bn.jpg";
+import g10 from "@/assets/images/gallery-10-pastel.jpg";
+import g11 from "@/assets/images/gallery-11-gala.jpg";
 
 export default function Home() {
-  const galleryImages = [g1, g2, g3, g4, g5, g6, g7, g8];
+  const galleryItems = [
+    { src: g1, alt: "Montaje completo de evento al aire libre" },
+    { src: g2, alt: "Mesa montada con arreglo floral y decoración" },
+    { src: g9, alt: "Pareja durante una celebración bajo una estructura de tela" },
+    { src: g10, alt: "Pastel de bodas decorado con flores amarillas" },
+    { src: g6, alt: "Mesa larga bajo carpa blanca con ambientación floral" },
+    { src: g5, alt: "Cócteles y servicio de bebidas durante un evento" },
+    { src: g11, alt: "Producción de iluminación y montaje para un evento nocturno" },
+    { src: corpImg2, alt: "Evento institucional en espacio corporativo" },
+  ];
 
   return (
     <PageWrapper>
@@ -71,6 +81,24 @@ export default function Home() {
           <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-3xl mx-auto">
             Acompañamos la planeación, organización, coordinación y producción de eventos, cuidando desde la estructura general hasta los detalles que hacen que cada celebración o encuentro tenga identidad propia.
           </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-4xl mx-auto mt-14 text-left">
+            <div className="aspect-[4/5] overflow-hidden">
+              <img
+                src={introImg1}
+                alt="Ambientación y mobiliario de un evento"
+                className="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div className="aspect-[4/5] overflow-hidden sm:mt-12">
+              <img
+                src={introImg2}
+                alt="Mesa preparada para una cena de evento"
+                className="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+          </div>
         </div>
       </section>
 
@@ -128,11 +156,11 @@ export default function Home() {
           </div>
           
           <div className="columns-1 sm:columns-2 lg:columns-3 gap-4 space-y-4">
-            {galleryImages.map((img, idx) => (
-              <div key={idx} className="break-inside-avoid overflow-hidden group">
+            {galleryItems.map((item) => (
+              <div key={item.src} className="break-inside-avoid overflow-hidden group">
                 <img
-                  src={img}
-                  alt={`Montaje de evento CABAL ${idx + 1}`}
+                  src={item.src}
+                  alt={item.alt}
                   loading="lazy"
                   className="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105"
                 />
@@ -154,7 +182,7 @@ export default function Home() {
               </p>
             </div>
             <div className="order-1 md:order-2 overflow-hidden aspect-[4/5] md:aspect-square">
-              <img src={socialesImg} alt="Celebración social" className="w-full h-full object-cover" loading="lazy" />
+              <img src={socialesImg} alt="Celebración social con mariachi" className="w-full h-full object-cover" loading="lazy" />
             </div>
           </div>
 

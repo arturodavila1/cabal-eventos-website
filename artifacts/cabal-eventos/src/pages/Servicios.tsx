@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import heroImg from "@/assets/images/gallery-6-carpa-blanca.jpg";
 import socialesImg from "@/assets/images/gallery-7-ceremonia-bn.jpg";
-import corpImg from "@/assets/images/corporativo-hyundai.jpg";
+import corpImg from "@/assets/images/corporativo-suzuki.jpg";
 
 export default function Servicios() {
   return (
