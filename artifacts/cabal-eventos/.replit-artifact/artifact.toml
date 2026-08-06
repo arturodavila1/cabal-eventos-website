@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "CABAL Eventos"
+description = "Sitio institucional para CABAL Eventos, agencia de planeación, organización, coordinación y producción de eventos sociales y corporativos en Coahuila, México, dirigida por Verónica Díaz López. Presenta la marca, servicios, portafolio fotográfico real, información de contacto (WhatsApp/correo) y páginas legales (Aviso de Privacidad, Términos y Condiciones). Sitio de solo contenido, sin backend ni base de datos."
+version = "1.0.0"
+id = "artifacts/cabal-eventos"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19753
+
+[services.development]
+run = "pnpm --filter @workspace/cabal-eventos run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/cabal-eventos", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/cabal-eventos/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19753"
+BASE_PATH = "/"

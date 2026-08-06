@@ -1,0 +1,846 @@
+Quiero que construyas la primera versión completa y funcional del sitio web de CABAL Eventos.
+
+IMPORTANTE:
+No quiero únicamente un mockup ni una propuesta de diseño. Construye el sitio funcional completo.
+
+El objetivo es terminar hoy una V1 publicable, profesional, responsive y suficientemente sólida para funcionar como el sitio institucional real del negocio.
+
+No sobre-diseñes.
+No agregues funcionalidades que no se solicitan.
+No inventes información, testimonios, cifras, años de experiencia, clientes, premios o certificaciones.
+Si algún dato no está disponible, no lo inventes.
+
+==================================================
+1. NEGOCIO
+==================================================
+
+Nombre comercial:
+CABAL Eventos
+
+Responsable / titular:
+Verónica Díaz López
+
+Actividad:
+Planeación y organización de eventos.
+
+Descripción utilizada actualmente por la marca:
+Planeación, organización, coordinación y producción de eventos sociales y corporativos.
+
+Servicios / tipos de eventos conocidos:
+- Bodas
+- XV años
+- Graduaciones
+- Eventos empresariales
+- Congresos
+- Planeación
+- Organización
+- Coordinación
+- Producción
+- Decoración
+- Montaje / renta relacionada con eventos
+
+No conviertas esta lista en 12 servicios independientes.
+Agrúpala de forma clara y elegante.
+
+Información de contacto:
+
+Teléfono / WhatsApp:
+866 280 9690
+
+Correo:
+atención.cabal@gmail.com
+
+Dirección:
+Calle Matías Ramos #560
+C.P. 25718
+Coahuila, México
+
+Dominio previsto:
+cabaleventos.mx
+
+Instagram:
+https://www.instagram.com/cabal.eventos/
+
+Facebook:
+https://www.facebook.com/cabaleventos.mx
+
+==================================================
+2. OBJETIVO DEL SITIO
+==================================================
+
+El sitio debe cumplir dos funciones:
+
+1. Ser una presencia digital profesional y creíble para CABAL Eventos.
+2. Permitir que una persona interesada entienda qué hace CABAL, vea evidencia visual de su trabajo y pueda contactar fácilmente al negocio.
+
+También necesitamos que el sitio tenga información institucional clara y consistente:
+- nombre del negocio
+- responsable
+- teléfono
+- correo
+- dirección
+- sitio web
+- redes sociales
+- políticas legales
+
+Esta información debe ser fácil de encontrar y estar presente especialmente en Contacto y footer.
+
+NO diseñes una landing page que parezca creada únicamente para una campaña.
+
+Debe sentirse como el sitio institucional real de una empresa de eventos.
+
+==================================================
+3. DIRECCIÓN VISUAL
+==================================================
+
+La identidad actual de CABAL utiliza negro y dorado.
+
+Sin embargo, NO quiero un sitio predominantemente negro ni una estética genérica de "lujo negro y dorado".
+
+Las fotografías reales de CABAL deben definir gran parte de la identidad visual del sitio.
+
+Paleta aproximada:
+
+- Marfil cálido / off-white como fondo principal
+- Negro suave / carbón para texto
+- Arena / beige / champagne como tonos secundarios
+- Dorado apagado como acento muy controlado
+- Negro para algunos elementos de contraste y footer
+
+Evitar:
+- gradientes dorados artificiales
+- exceso de negro
+- brillos
+- efectos metallic CSS
+- estética de casino/hotel de lujo
+- cards por todas partes
+- bordes redondeados exagerados
+- glassmorphism
+- iconografía innecesaria
+- animaciones excesivas
+- aspecto de template SaaS
+- aspecto de wedding template genérico
+
+Quiero una estética:
+
+editorial
+elegante
+contemporánea
+cálida
+fotográfica
+limpia
+profesional
+
+Debe sentirse premium por composición, fotografía, espacio y tipografía, NO por agregar adornos.
+
+==================================================
+4. REFERENCIAS
+==================================================
+
+Usa estas páginas únicamente como referencias de categoría, composición y nivel visual.
+
+NO copies layouts, textos ni identidad.
+
+https://carlosguillermo.com/
+https://www.theweddingplanner.mx/
+https://osvaldomartinez.com/
+
+Interpretación de las referencias:
+
+Carlos Guillermo:
+tomar inspiración de su composición editorial, protagonismo de fotografía y uso del espacio.
+
+The Wedding Planner:
+tomar inspiración de la claridad con la que comunica el servicio y estructura la información.
+
+Osvaldo Martínez:
+tomar inspiración del equilibrio entre fotografía, trabajo realizado, personalidad y credibilidad.
+
+CABAL debe terminar con identidad propia.
+
+==================================================
+5. ASSETS
+==================================================
+
+Voy a subir fotografías reales de CABAL y varios archivos del logo.
+
+USA LOS ASSETS REALES.
+
+No uses fotografías stock.
+No generes fotografías con IA.
+No reemplaces las fotografías reales por placeholders.
+
+Analiza los assets disponibles y asígnalos según su contenido.
+
+Tenemos fotografías de:
+
+- montajes completos
+- mesas
+- decoración
+- arreglos florales
+- bebidas / detalles
+- bodas
+- invitados
+- eventos corporativos
+- Hyundai
+- Suzuki
+- equipo CABAL
+- Verónica trabajando/coordinando
+- certificaciones / formación
+
+IMPORTANTE:
+
+Las fotografías son el principal recurso visual.
+
+No necesitas utilizar todas.
+
+Selecciona las mejores y evita repetir fotografías innecesariamente.
+
+Para el hero:
+prioriza una fotografía amplia de un montaje completo que permita colocar texto con buena legibilidad.
+
+Existe material de un montaje beige / terracota bajo carpa con mesas largas, flores y lámparas que puede funcionar especialmente bien.
+
+Para Verónica:
+prioriza la fotografía vertical donde aparece trabajando en un evento con headset y brazos cruzados.
+
+Para corporativos:
+hay fotografías de proyectos/eventos relacionados con Hyundai y Suzuki.
+
+No hagas afirmaciones contractuales como:
+"clientes de CABAL"
+"nuestros clientes incluyen Hyundai y Suzuki"
+
+Las imágenes pueden mostrarse como parte del trabajo/eventos realizados, pero no inventes relaciones comerciales que no hayan sido proporcionadas.
+
+==================================================
+6. ARQUITECTURA
+==================================================
+
+Quiero un sitio pequeño, no una aplicación.
+
+Navegación principal:
+
+Inicio
+Servicios
+Nosotros
+Contacto
+
+Además:
+
+Aviso de privacidad
+Términos y condiciones
+
+No necesitamos blog.
+No necesitamos CMS.
+No necesitamos login.
+No necesitamos dashboard.
+No necesitamos e-commerce.
+No necesitamos base de datos.
+
+La Home debe contener suficiente información para entender prácticamente todo el negocio sin navegar a otras páginas.
+
+==================================================
+7. HOME
+==================================================
+
+Construye aproximadamente esta narrativa.
+
+No conviertas necesariamente cada punto en una card.
+
+-------------------------
+A. NAVBAR
+-------------------------
+
+Logo CABAL.
+
+Links:
+Inicio
+Servicios
+Nosotros
+Contacto
+
+CTA:
+Hablemos / Cotiza tu evento
+
+En móvil usar navegación limpia y accesible.
+
+-------------------------
+B. HERO
+-------------------------
+
+Hero fotográfico de alto impacto.
+
+Usar una fotografía real de un montaje completo.
+
+Copy sugerido:
+
+CABAL EVENTOS
+
+Eventos pensados de principio a fin.
+
+Planeación, organización, coordinación y producción de eventos sociales y corporativos.
+
+CTA principal:
+Hablemos de tu evento
+
+CTA secundario opcional:
+Conoce nuestro trabajo
+
+No agregues párrafos largos.
+
+El hero debe comunicar inmediatamente:
+eventos + calidad + planeación + ejecución.
+
+-------------------------
+C. INTRODUCCIÓN
+-------------------------
+
+Eyebrow:
+CABAL Eventos
+
+Headline aproximado:
+
+Cada evento comienza con una idea.
+Nosotros ayudamos a convertirla en una experiencia bien ejecutada.
+
+Copy:
+
+Acompañamos la planeación, organización, coordinación y producción de eventos, cuidando desde la estructura general hasta los detalles que hacen que cada celebración o encuentro tenga identidad propia.
+
+Mantener breve.
+
+Combinar texto con 1–2 fotografías editoriales.
+
+-------------------------
+D. QUÉ HACEMOS
+-------------------------
+
+Headline:
+De la planeación al último detalle.
+
+Mostrar los cuatro pilares:
+
+Planeación
+Definimos necesidades, prioridades y la estructura general del evento.
+
+Organización
+Ordenamos los elementos necesarios para llevar el evento de la idea a la ejecución.
+
+Coordinación
+Damos seguimiento a los diferentes participantes y momentos para que el evento avance de forma organizada.
+
+Producción
+Integramos montaje, ambientación y ejecución para materializar la experiencia planeada.
+
+No prometas cosas que no estén confirmadas.
+
+Debajo o integrado visualmente:
+
+Eventos sociales
+Bodas · XV años · Graduaciones · Celebraciones
+
+Eventos corporativos
+Eventos empresariales · Congresos · Activaciones y encuentros
+
+Si "activaciones" no puede sustentarse con la información proporcionada, omítelo.
+
+-------------------------
+E. TRABAJO / GALERÍA
+-------------------------
+
+Crear una sección altamente visual.
+
+Headline posible:
+Eventos que toman forma.
+
+Usar un grid editorial/masonry cuidadosamente diseñado.
+
+Mostrar:
+- montaje completo
+- mesas
+- florales
+- decoración
+- detalles
+- evento ocurriendo
+- fotografía corporativa
+
+Aproximadamente 6–8 imágenes.
+
+No convertirlo en un carrusel automático.
+
+No poner captions inventados.
+
+La composición debe sentirse como portafolio editorial.
+
+-------------------------
+F. EVENTOS SOCIALES + CORPORATIVOS
+-------------------------
+
+Mostrar claramente que CABAL trabaja en ambos mundos.
+
+Puede ser una sección dividida en dos grandes bloques fotográficos.
+
+SOCIALES
+
+Bodas, XV años, graduaciones y celebraciones.
+
+Copy breve sobre planeación y coordinación de experiencias personales.
+
+CORPORATIVOS
+
+Eventos empresariales, congresos y encuentros profesionales.
+
+Copy breve sobre organización, coordinación y producción.
+
+Usar fotografías reales distintas para cada categoría.
+
+Para corporativos se pueden utilizar imágenes de Hyundai / Suzuki sin afirmar relaciones comerciales adicionales.
+
+-------------------------
+G. VERÓNICA / NOSOTROS
+-------------------------
+
+Crear una sección humana y profesional.
+
+Usar la fotografía de Verónica trabajando con headset.
+
+Eyebrow:
+Detrás de CABAL
+
+Headline:
+Verónica Díaz López
+
+Subheadline:
+Dirección y coordinación de eventos
+
+Copy sugerido:
+
+Cada evento requiere organización, comunicación y atención a los detalles. Desde CABAL, Verónica dirige y coordina el trabajo necesario para transformar una idea en una experiencia cuidadosamente ejecutada.
+
+No inventes años de experiencia.
+
+No inventes número de eventos.
+
+No inventes formación académica.
+
+Existe evidencia visual de formación/certificaciones relacionadas con Mexican Event Planner Academy.
+
+Si se menciona, mantenerlo conservador:
+
+"Formación especializada en planeación de eventos."
+
+No mostrar credenciales específicas como texto si no se puede confirmar exactamente su denominación desde los assets.
+
+-------------------------
+H. CTA
+-------------------------
+
+Sección clara antes del footer.
+
+Headline:
+
+Hablemos de tu próximo evento.
+
+Copy:
+
+Cuéntanos qué estás planeando y comencemos a darle forma.
+
+CTA principal:
+Contactar por WhatsApp
+
+Debe abrir WhatsApp al:
++52 866 280 9690
+
+Puedes prellenar un mensaje sencillo:
+
+"Hola, me gustaría recibir información sobre la planeación de un evento."
+
+CTA secundario:
+Enviar correo
+
+-------------------------
+I. FOOTER
+-------------------------
+
+Debe contener información institucional completa.
+
+CABAL Eventos
+
+Planeación, organización, coordinación y producción de eventos sociales y corporativos.
+
+Calle Matías Ramos #560
+C.P. 25718
+Coahuila, México
+
+866 280 9690
+
+atención.cabal@gmail.com
+
+Instagram
+Facebook
+
+Links:
+
+Inicio
+Servicios
+Nosotros
+Contacto
+Aviso de privacidad
+Términos y condiciones
+
+© 2026 CABAL Eventos. Todos los derechos reservados.
+
+==================================================
+8. PÁGINA SERVICIOS
+==================================================
+
+Crear una página sencilla pero real.
+
+Hero:
+Planeación y producción de eventos.
+
+Explicar brevemente:
+
+Planeación
+Organización
+Coordinación
+Producción
+
+Después:
+
+Eventos sociales
+- Bodas
+- XV años
+- Graduaciones
+- Celebraciones
+
+Eventos corporativos
+- Eventos empresariales
+- Congresos
+
+Decoración / montaje puede mencionarse dentro del servicio cuando sea apropiado.
+
+No crear paquetes ni precios.
+
+CTA:
+Cuéntanos sobre tu evento.
+
+==================================================
+9. PÁGINA NOSOTROS
+==================================================
+
+Crear una página breve.
+
+CABAL Eventos.
+
+Explicar qué hace la empresa sin inventar historia o fechas.
+
+Incluir:
+
+Verónica Díaz López
+Dirección y coordinación de eventos
+
+Fotografía real.
+
+Mencionar de manera prudente la formación especializada en planeación de eventos.
+
+Incluir 2–4 fotografías reales del trabajo/equipo.
+
+No inventar misión/visión corporativa genérica.
+
+==================================================
+10. CONTACTO
+==================================================
+
+Esta página es especialmente importante.
+
+Mostrar claramente:
+
+CABAL Eventos
+
+Verónica Díaz López
+
+Teléfono / WhatsApp:
+866 280 9690
+
+Correo:
+atención.cabal@gmail.com
+
+Dirección:
+Calle Matías Ramos #560
+C.P. 25718
+Coahuila, México
+
+Instagram:
+https://www.instagram.com/cabal.eventos/
+
+Facebook:
+https://www.facebook.com/cabaleventos.mx
+
+Agregar CTA grande de WhatsApp.
+
+Puedes agregar formulario sencillo:
+
+Nombre
+Teléfono
+Correo
+Tipo de evento
+Fecha aproximada
+Mensaje
+
+Pero NO construyas backend complejo.
+
+Si el formulario no tiene un método funcional de entrega, NO finjas que funciona.
+
+En ese caso:
+- implementa mailto, o
+- deja claramente preparado el componente para conectar posteriormente.
+
+WhatsApp será el CTA principal.
+
+==================================================
+11. AVISO DE PRIVACIDAD
+==================================================
+
+Crear una página real y legible en:
+
+/aviso-de-privacidad
+
+Debe ser un aviso de privacidad básico apropiado para un negocio mexicano que recibe información de prospectos mediante contacto/formulario.
+
+Responsable:
+Verónica Díaz López / CABAL Eventos
+
+Datos de contacto:
+atención.cabal@gmail.com
+
+Explicar de forma sencilla:
+
+- qué datos podrían recopilarse
+- finalidad de contacto/cotización
+- uso de información
+- derechos relacionados con datos personales
+- medio de contacto
+- cambios al aviso
+
+IMPORTANTE:
+No inventes registros, autoridades, domicilios distintos, transferencias de datos o mecanismos legales que no conocemos.
+
+No presentes el texto como asesoría jurídica.
+
+Debe ser una política razonable y conservadora para esta V1.
+
+==================================================
+12. TÉRMINOS Y CONDICIONES
+==================================================
+
+Crear:
+
+/terminos-y-condiciones
+
+Términos básicos de uso del sitio web.
+
+Incluir:
+
+- naturaleza informativa del sitio
+- solicitudes de información no constituyen contratación
+- disponibilidad de servicios sujeta a confirmación
+- propiedad del contenido
+- uso razonable del sitio
+- enlaces externos/redes sociales
+- modificaciones
+- contacto
+
+No inventes condiciones comerciales, políticas de cancelación, anticipos, reembolsos o contratos de eventos porque no tenemos esa información.
+
+==================================================
+13. SEO / METADATA
+==================================================
+
+Configurar metadata básica.
+
+Title home:
+CABAL Eventos | Planeación y Organización de Eventos
+
+Description:
+Planeación, organización, coordinación y producción de eventos sociales y corporativos. Bodas, XV años, graduaciones, congresos y eventos empresariales.
+
+Configurar:
+- title por página
+- meta descriptions
+- Open Graph básico
+- favicon utilizando identidad CABAL si es posible
+- semantic HTML
+- heading hierarchy correcta
+- alt text descriptivo y natural
+
+Preparar el dominio:
+cabaleventos.mx
+
+==================================================
+14. RESPONSIVE
+==================================================
+
+Mobile es prioritario.
+
+Revisar especialmente:
+
+- hero
+- navegación
+- fotografías
+- grids
+- tamaños de headings
+- CTAs
+- footer
+- teléfono y correo
+- links legales
+
+No debe haber:
+- overflow horizontal
+- textos minúsculos
+- imágenes deformadas
+- botones demasiado pequeños
+- hero ilegible
+
+==================================================
+15. PERFORMANCE
+==================================================
+
+Las fotografías originales pueden ser pesadas.
+
+Optimízalas apropiadamente para web.
+
+Usar:
+- formatos modernos cuando sea posible
+- lazy loading fuera del hero
+- dimensiones correctas
+- responsive images
+- evitar cargar imágenes enormes cuando no son necesarias
+
+No sacrificar excesivamente calidad visual.
+
+El sitio debe sentirse rápido en móvil.
+
+==================================================
+16. ACCESIBILIDAD
+==================================================
+
+Mantener:
+- contraste adecuado
+- navegación por teclado
+- labels en formulario
+- alt text
+- focus states
+- botones/links semánticos
+- tamaño de targets adecuado en móvil
+
+==================================================
+17. IMPLEMENTACIÓN
+==================================================
+
+Mantener la implementación sencilla.
+
+Este es un website institucional, no una web app.
+
+Prioridades:
+
+1. Calidad visual
+2. Responsive
+3. Performance
+4. Claridad de información
+5. Facilidad de mantenimiento
+6. Publicarlo rápidamente
+
+Evita dependencias innecesarias.
+
+No agregues:
+- base de datos
+- autenticación
+- CMS
+- dashboards
+- animaciones complejas
+- frameworks adicionales sin necesidad
+
+Si utilizas React, mantén componentes claros y reutilizables.
+
+==================================================
+18. IMPORTANTE: NO INVENTAR
+==================================================
+
+No inventes:
+
+- testimonios
+- reviews
+- número de clientes
+- número de eventos
+- años de experiencia
+- "desde XXXX"
+- premios
+- partners
+- marcas atendidas
+- precios
+- paquetes
+- garantías
+- ciudades atendidas
+- certificaciones no confirmadas
+- miembros del equipo no proporcionados
+
+Si una afirmación no está sustentada por este brief o los assets, no la agregues.
+
+==================================================
+19. CRITERIO DE TERMINADO
+==================================================
+
+Considera V1 terminada cuando:
+
+[ ] Home completa
+[ ] Servicios completa
+[ ] Nosotros completa
+[ ] Contacto completo
+[ ] Aviso de privacidad
+[ ] Términos y condiciones
+[ ] Fotografías reales integradas
+[ ] Logo CABAL integrado
+[ ] WhatsApp funcionando
+[ ] Email funcionando
+[ ] Instagram funcionando
+[ ] Facebook funcionando
+[ ] Dirección visible
+[ ] Información del negocio consistente en todo el sitio
+[ ] Footer institucional completo
+[ ] Mobile revisado
+[ ] Desktop revisado
+[ ] Sin contenido inventado
+[ ] Sin placeholders
+[ ] Sin lorem ipsum
+[ ] Metadata básica
+[ ] Imágenes optimizadas
+[ ] Sin errores visibles de consola
+[ ] Sitio listo para deployment
+
+==================================================
+20. FORMA DE TRABAJAR
+==================================================
+
+Primero:
+
+1. Inspecciona todos los assets que subí.
+2. Identifica logos y fotografías.
+3. Decide cuáles fotografías utilizarás en cada sección.
+4. Construye el sitio completo.
+
+NO te detengas a preguntarme decisiones menores de diseño.
+
+Toma decisiones razonables basadas en este brief.
+
+Si encuentras una contradicción importante o falta un dato imprescindible para que algo funcione, indícalo.
+
+De lo contrario, procede directamente con la construcción.
+
+Al terminar, dame únicamente:
+
+1. Qué construiste.
+2. Qué información asumiste, si hubo alguna.
+3. Qué elementos necesitan confirmación.
+4. Qué falta antes de publicar.
