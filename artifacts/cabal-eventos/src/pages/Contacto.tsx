@@ -41,7 +41,8 @@ export default function Contacto() {
                     CABAL Eventos<br/>
                     Verónica Díaz López<br/>
                     Calle Matías Ramos #560, C.P. 25718<br/>
-                    Monclova, Coahuila, México
+                    Monclova, Coahuila, México<br/>
+                    cabaleventos.mx
                   </address>
                 </div>
                 

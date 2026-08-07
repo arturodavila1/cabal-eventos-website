@@ -10,7 +10,7 @@ export const avisoPrivacidadContent = {
     {
       heading: "Datos personales que recabamos",
       paragraphs: [
-        "Cuando nos contactas a través de este sitio web, por WhatsApp, correo electrónico o formulario de contacto, podemos recabar los siguientes datos:",
+        "Cuando nos contactas directamente por WhatsApp o correo electrónico, podemos recabar los siguientes datos:",
       ],
       list: [
         "Nombre",
@@ -21,7 +21,7 @@ export const avisoPrivacidadContent = {
         "Cualquier otra información que decidas compartir en tu mensaje",
       ],
       afterList:
-        "No recabamos datos sensibles, financieros u otro tipo de información a través de este sitio.",
+        "No solicitamos datos sensibles ni financieros.",
     },
     {
       heading: "Finalidad del tratamiento",
@@ -32,7 +32,7 @@ export const avisoPrivacidadContent = {
         "Comunicarnos contigo por teléfono, WhatsApp o correo electrónico respecto a tu solicitud",
       ],
       afterList:
-        "No utilizamos tus datos personales para fines distintos a los aquí descritos, ni los compartimos, vendemos o transferimos a terceros ajenos a CABAL Eventos.",
+        "No utilizamos tus datos personales para fines distintos a los aquí descritos.",
     },
     {
       heading: "Medios de contacto",
@@ -40,6 +40,7 @@ export const avisoPrivacidadContent = {
       list: [
         "Correo electrónico: atencion.cabal@gmail.com",
         "Teléfono / WhatsApp: 866 280 9690",
+        "Sitio web: cabaleventos.mx",
       ],
     },
     {

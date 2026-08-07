@@ -23,9 +23,10 @@ export function Footer() {
           <div className="md:col-span-4 flex flex-col md:items-center">
             <h2 className="text-xs uppercase tracking-widest font-bold mb-6 text-[#C5A880]">Contacto</h2>
             <address className="not-italic text-sm text-[#A3A3A3] space-y-3 flex flex-col md:items-center text-left md:text-center">
-              <p>Calle Matías Ramos #560, C.P. 25718<br/>Monclova, Coahuila, México</p>
+              <p>Verónica Díaz López<br/>Calle Matías Ramos #560, C.P. 25718<br/>Monclova, Coahuila, México</p>
               <a href="tel:+528662809690" className="hover:text-white transition-colors block">866 280 9690</a>
               <a href="mailto:atencion.cabal@gmail.com" className="hover:text-white transition-colors block">atencion.cabal@gmail.com</a>
+              <p>cabaleventos.mx</p>
             </address>
           </div>
 
