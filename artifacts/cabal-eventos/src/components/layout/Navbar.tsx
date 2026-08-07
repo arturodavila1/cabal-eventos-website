@@ -22,6 +22,17 @@ export function Navbar() {
     setMobileMenuOpen(false);
   }, [location]);
 
+  useEffect(() => {
+    if (!mobileMenuOpen) return;
+
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [mobileMenuOpen]);
+
   const navLinks = [
     { href: "/", label: "Inicio" },
     { href: "/servicios", label: "Servicios" },
@@ -73,24 +84,29 @@ export function Navbar() {
 
         {/* Mobile Menu Toggle */}
         <button
-          className="md:hidden z-50 text-foreground"
+          className="md:hidden relative z-[70] text-foreground"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           data-testid="button-mobile-menu"
-          aria-label="Toggle menu"
+          aria-label={mobileMenuOpen ? "Cerrar menú" : "Abrir menú"}
+          aria-expanded={mobileMenuOpen}
         >
           {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
 
         {/* Mobile Navigation */}
         {mobileMenuOpen && (
-          <div className="fixed inset-0 bg-background pt-24 px-6 pb-6 flex flex-col justify-between md:hidden animate-in fade-in slide-in-from-top-4">
-            <ul className="flex flex-col gap-6 text-center">
+          <div
+            className="fixed inset-0 z-[60] flex min-h-dvh flex-col justify-between overflow-y-auto border-t border-border bg-[hsl(var(--background))] px-6 pb-10 pt-28 shadow-xl md:hidden animate-in fade-in slide-in-from-top-4"
+            role="dialog"
+            aria-label="Menú principal"
+          >
+            <ul className="flex flex-col gap-2 text-center">
               {navLinks.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
                     className={cn(
-                      "text-2xl font-serif tracking-wide hover:text-accent transition-colors",
+                      "block py-3 text-2xl font-serif tracking-wide text-foreground transition-colors hover:text-accent",
                       location === link.href ? "text-foreground" : "text-muted-foreground"
                     )}
                   >
@@ -98,9 +114,9 @@ export function Navbar() {
                   </Link>
                 </li>
               ))}
-              <li className="mt-4">
+              <li className="mt-3 border-t border-border/70 pt-3">
                 <Link href="/contacto">
-                  <span className="text-2xl font-serif tracking-wide hover:text-accent transition-colors">
+                  <span className="block py-3 text-2xl font-serif tracking-wide text-foreground transition-colors hover:text-accent">
                     Contacto
                   </span>
                 </Link>
