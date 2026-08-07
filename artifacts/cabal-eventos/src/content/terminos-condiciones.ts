@@ -16,7 +16,7 @@ export const terminosCondicionesContent = {
     {
       heading: "Sobre las solicitudes de información",
       paragraphs: [
-        "El envío de un mensaje a través de WhatsApp, correo electrónico o cualquier formulario disponible en este sitio no constituye una contratación de servicios ni genera compromiso alguno entre las partes. Toda solicitud de información será atendida de manera personalizada y cualquier acuerdo de servicio se formalizará por separado, directamente con CABAL Eventos.",
+        "El envío de un mensaje a través de WhatsApp o correo electrónico, así como cualquier contacto realizado por medio de nuestras redes sociales, no constituye una contratación de servicios ni genera compromiso alguno entre las partes. Toda solicitud de información será atendida de manera personalizada y cualquier acuerdo de servicio se formalizará por separado, directamente con CABAL Eventos.",
       ],
     },
     {
