@@ -55,6 +55,8 @@ export function Navbar() {
             src={logoWordmark}
             alt="CABAL Eventos"
             className="h-6 md:h-8 w-auto object-contain"
+            width={441}
+            height={76}
           />
         </Link>
 

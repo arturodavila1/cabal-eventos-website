@@ -1,9 +1,7 @@
 import { PageWrapper } from "@/components/layout/PageWrapper";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
-import heroImg from "@/assets/images/gallery-6-carpa-blanca.jpg";
 import socialesImg from "@/assets/images/gallery-7-ceremonia-bn.jpg";
-import corpImg from "@/assets/images/corporativo-suzuki.jpg";
 
 export default function Servicios() {
   return (
@@ -24,6 +22,7 @@ export default function Servicios() {
       {/* Los 4 Pilares */}
       <section className="py-20 bg-secondary/30">
         <div className="container mx-auto px-6">
+          <h2 className="sr-only">Nuestro proceso de trabajo</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12 max-w-7xl mx-auto">
             <div className="border-l border-border pl-6">
               <span className="text-3xl font-serif text-muted-foreground/30 block mb-4">01</span>
@@ -80,7 +79,7 @@ export default function Servicios() {
               </div>
             </div>
             <div className="order-1 md:order-2 aspect-[3/4] overflow-hidden">
-              <img src={socialesImg} alt="Coordinación de evento social" className="w-full h-full object-cover" />
+              <img src={socialesImg} alt="Coordinación de evento social" className="w-full h-full object-cover" loading="lazy" width={1237} height={1600} />
             </div>
           </div>
         </div>
@@ -89,10 +88,7 @@ export default function Servicios() {
       {/* Eventos Corporativos */}
       <section className="py-24 bg-secondary/10 border-t border-border">
         <div className="container mx-auto px-6 max-w-6xl">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
-            <div className="aspect-[4/3] overflow-hidden">
-              <img src={corpImg} alt="Montaje de evento corporativo" className="w-full h-full object-cover" />
-            </div>
+          <div className="max-w-3xl mx-auto">
             <div>
               <span className="text-xs uppercase tracking-widest text-accent mb-4 block font-bold">Servicios Empresariales</span>
               <h2 className="text-3xl md:text-4xl font-serif mb-6">Eventos corporativos</h2>

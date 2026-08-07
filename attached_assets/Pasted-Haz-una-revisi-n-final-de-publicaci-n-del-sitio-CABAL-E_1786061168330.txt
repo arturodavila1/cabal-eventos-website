@@ -1,0 +1,98 @@
+Haz una revisión final de publicación del sitio CABAL Eventos.
+
+IMPORTANTE:
+No rediseñes el sitio.
+No cambies la arquitectura.
+No cambies la dirección visual.
+No agregues nuevas secciones.
+No reemplaces fotografías salvo lo indicado.
+No reescribas el copy por estilo.
+
+Quiero únicamente QA y correcciones objetivas antes de publicar.
+
+1. Verifica que la información institucional sea idéntica en Home, Contacto, footer, Aviso de Privacidad y Términos:
+
+CABAL Eventos
+Verónica Díaz López
+866 280 9690
+Calle Matías Ramos #560
+C.P. 25718
+Monclova, Coahuila, México
+atencion.cabal@gmail.com
+
+Si actualmente la dirección omite Monclova, agrégalo para que quede:
+Calle Matías Ramos #560, C.P. 25718, Monclova, Coahuila, México.
+
+2. Busca cualquier variante o inconsistencia de:
+- nombre
+- teléfono
+- dirección
+- correo
+- responsable
+
+y unifícala.
+
+3. Revisa todos los enlaces:
+- WhatsApp
+- email
+- Instagram
+- Facebook
+- navegación interna
+- Aviso de Privacidad
+- Términos y Condiciones
+
+Confirma que no haya links rotos.
+
+4. Si la fotografía de Suzuki todavía aparece en la página Servicios, elimínala también y ajusta el layout para que no quede un hueco.
+No cambies las demás fotografías.
+
+5. Mantén como fotografía principal de Verónica la imagen con headset que ya está utilizada.
+No agregues más fotografías de Verónica.
+
+6. Revisa responsive en:
+- 375 px
+- 768 px
+- desktop
+
+Corrige únicamente problemas reales:
+- overflow
+- texto cortado
+- imágenes deformadas
+- spacing roto
+- botones demasiado pequeños
+- navegación
+- footer
+- headings fuera de escala
+
+7. Revisa performance básico:
+- hero no debe lazy-load
+- imágenes debajo del fold sí pueden usar lazy loading
+- no cargar archivos innecesariamente grandes si ya existe optimización fácil
+- evitar layout shift evidente
+
+8. Revisa SEO técnico existente:
+- title único por página
+- meta description
+- favicon
+- Open Graph
+- un solo H1 por página
+- alt text razonable
+
+9. Revisa accesibilidad básica:
+- botones y enlaces distinguibles
+- focus states
+- labels
+- contraste
+- imágenes con alt
+- links externos apropiadamente configurados
+
+10. Corre typecheck/build y revisa logs.
+
+Al terminar NO hagas más cambios creativos.
+
+Respóndeme únicamente con:
+
+A. Problemas encontrados y corregidos.
+B. Problemas encontrados que requieren mi decisión.
+C. Confirmación de si está listo para publicar.
+D. URL/ruta que debo revisar antes de conectar el dominio.

@@ -20,13 +20,13 @@ import g11 from "@/assets/images/gallery-11-gala.jpg";
 
 export default function Home() {
   const galleryItems = [
-    { src: g1, alt: "Montaje completo de evento al aire libre" },
-    { src: g2, alt: "Mesa montada con arreglo floral y decoración" },
-    { src: g9, alt: "Pareja durante una celebración bajo una estructura de tela" },
-    { src: g10, alt: "Pastel de bodas decorado con flores amarillas" },
-    { src: g6, alt: "Mesa larga bajo carpa blanca con ambientación floral" },
-    { src: g5, alt: "Cócteles y servicio de bebidas durante un evento" },
-    { src: g11, alt: "Producción de iluminación y montaje para un evento nocturno" },
+    { src: g1, alt: "Montaje completo de evento al aire libre", width: 1600, height: 1066 },
+    { src: g2, alt: "Mesa montada con arreglo floral y decoración", width: 1204, height: 1600 },
+    { src: g9, alt: "Pareja durante una celebración bajo una estructura de tela", width: 1200, height: 1600 },
+    { src: g10, alt: "Pastel de bodas decorado con flores amarillas", width: 1200, height: 1600 },
+    { src: g6, alt: "Mesa larga bajo carpa blanca con ambientación floral", width: 1204, height: 1600 },
+    { src: g5, alt: "Cócteles y servicio de bebidas durante un evento", width: 1204, height: 1600 },
+    { src: g11, alt: "Producción de iluminación y montaje para un evento nocturno", width: 1285, height: 1600 },
   ];
 
   return (
@@ -39,6 +39,9 @@ export default function Home() {
             alt="Montaje de evento"
             className="w-full h-full object-cover"
             loading="eager"
+            fetchPriority="high"
+            width={1440}
+            height={1920}
           />
           <div className="absolute inset-0 bg-black/40"></div>
         </div>
@@ -86,6 +89,8 @@ export default function Home() {
                 alt="Ambientación y mobiliario de un evento"
                 className="w-full h-full object-cover"
                 loading="lazy"
+                width={1200}
+                height={1600}
               />
             </div>
             <div className="aspect-[4/5] overflow-hidden sm:mt-12">
@@ -94,6 +99,8 @@ export default function Home() {
                 alt="Mesa preparada para una cena de evento"
                 className="w-full h-full object-cover"
                 loading="lazy"
+                width={1080}
+                height={1440}
               />
             </div>
           </div>
@@ -160,6 +167,8 @@ export default function Home() {
                   src={item.src}
                   alt={item.alt}
                   loading="lazy"
+                  width={item.width}
+                  height={item.height}
                   className="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
@@ -171,6 +180,7 @@ export default function Home() {
       {/* 5. SOCIALES + CORPORATIVOS */}
       <section className="py-24 bg-background">
         <div className="container mx-auto px-6 max-w-6xl">
+          <h2 className="sr-only">Eventos sociales y corporativos</h2>
           {/* Bloque Sociales */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-24">
             <div className="order-2 md:order-1">
@@ -180,14 +190,14 @@ export default function Home() {
               </p>
             </div>
             <div className="order-1 md:order-2 overflow-hidden aspect-[4/5] md:aspect-square">
-              <img src={socialesImg} alt="Celebración social con mariachi" className="w-full h-full object-cover" loading="lazy" />
+              <img src={socialesImg} alt="Celebración social con mariachi" className="w-full h-full object-cover" loading="lazy" width={1204} height={1600} />
             </div>
           </div>
 
           {/* Bloque Corporativos */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div className="overflow-hidden aspect-[4/5] md:aspect-square">
-              <img src={corpImg1} alt="Montaje evento empresarial" className="w-full h-full object-cover" loading="lazy" />
+              <img src={corpImg1} alt="Montaje evento empresarial" className="w-full h-full object-cover" loading="lazy" width={1440} height={1440} />
             </div>
             <div className="pl-0 md:pl-8">
               <h3 className="text-2xl md:text-3xl font-serif mb-6">Eventos empresariales, congresos y encuentros profesionales.</h3>
@@ -204,7 +214,7 @@ export default function Home() {
         <div className="container mx-auto px-6 max-w-5xl">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
             <div className="md:col-span-5 aspect-[3/4] overflow-hidden">
-              <img src={veronicaImg} alt="Verónica Díaz López" className="w-full h-full object-cover" loading="lazy" />
+              <img src={veronicaImg} alt="Verónica Díaz López" className="w-full h-full object-cover" loading="lazy" width={703} height={1200} />
             </div>
             <div className="md:col-span-7">
               <span className="text-xs uppercase tracking-widest font-bold text-accent mb-4 block">Detrás de CABAL</span>

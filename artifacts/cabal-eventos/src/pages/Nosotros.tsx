@@ -45,6 +45,9 @@ export default function Nosotros() {
                   src={veronicaPortrait} 
                   alt="Verónica Díaz López - Retrato" 
                   className="w-full h-full object-cover"
+                  width={703}
+                  height={1200}
+                  loading="lazy"
                 />
               </div>
             </div>
@@ -68,6 +71,9 @@ export default function Nosotros() {
                 src={equipoCabal} 
                 alt="Equipo CABAL trabajando" 
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                width={1080}
+                height={1080}
+                loading="lazy"
               />
             </div>
           </div>

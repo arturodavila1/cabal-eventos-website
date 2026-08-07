@@ -94,7 +94,7 @@
   --muted-foreground: 0 0% 40%;
 
   /* Muted gold */
-  --accent: 35 38% 64%;
+  --accent: 35 38% 44%;
   --accent-foreground: 0 0% 98%;
 
   --destructive: 0 84% 60%;
@@ -195,6 +195,11 @@
 
   body {
     @apply font-sans antialiased bg-background text-foreground;
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 3px;
   }
   
   h1, h2, h3, h4, h5, h6 {

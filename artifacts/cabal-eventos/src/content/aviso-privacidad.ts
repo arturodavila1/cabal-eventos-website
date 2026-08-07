@@ -5,7 +5,7 @@ export const avisoPrivacidadContent = {
   title: "Aviso de Privacidad",
   lastUpdated: "Última actualización: agosto de 2026",
   intro:
-    "CABAL Eventos, bajo la responsabilidad de Verónica Díaz López (en adelante \"CABAL Eventos\" o \"el Responsable\"), con domicilio en Calle Matías Ramos #560, C.P. 25718, Coahuila, México, es responsable del tratamiento de los datos personales que nos proporciones a través de este sitio web, en cumplimiento con la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.",
+    "CABAL Eventos, bajo la responsabilidad de Verónica Díaz López (en adelante \"CABAL Eventos\" o \"el Responsable\"), con domicilio en Calle Matías Ramos #560, C.P. 25718, Monclova, Coahuila, México, es responsable del tratamiento de los datos personales que nos proporciones a través de este sitio web, en cumplimiento con la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.",
   sections: [
     {
       heading: "Datos personales que recabamos",
@@ -38,14 +38,14 @@ export const avisoPrivacidadContent = {
       heading: "Medios de contacto",
       paragraphs: ["Puedes contactarnos a través de:"],
       list: [
-        "Correo electrónico: atención.cabal@gmail.com",
+        "Correo electrónico: atencion.cabal@gmail.com",
         "Teléfono / WhatsApp: 866 280 9690",
       ],
     },
     {
       heading: "Derechos ARCO",
       paragraphs: [
-        "Tienes derecho a acceder, rectificar, cancelar u oponerte al tratamiento de tus datos personales (derechos ARCO), así como a revocar el consentimiento que en su caso nos hayas otorgado. Para ejercer cualquiera de estos derechos, puedes escribirnos al correo atención.cabal@gmail.com indicando tu nombre y la solicitud correspondiente.",
+        "Tienes derecho a acceder, rectificar, cancelar u oponerte al tratamiento de tus datos personales (derechos ARCO), así como a revocar el consentimiento que en su caso nos hayas otorgado. Para ejercer cualquiera de estos derechos, puedes escribirnos al correo atencion.cabal@gmail.com indicando tu nombre y la solicitud correspondiente.",
       ],
     },
     {

@@ -22,26 +22,26 @@ export default function Contacto() {
               
               <div className="space-y-8">
                 <div>
-                  <h3 className="text-sm font-bold uppercase tracking-widest text-foreground mb-2">Teléfono / WhatsApp</h3>
+                  <h2 className="text-sm font-bold uppercase tracking-widest text-foreground mb-2">Teléfono / WhatsApp</h2>
                   <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="text-lg text-muted-foreground hover:text-accent transition-colors">
                     866 280 9690
                   </a>
                 </div>
                 
                 <div>
-                  <h3 className="text-sm font-bold uppercase tracking-widest text-foreground mb-2">Correo electrónico</h3>
+                  <h2 className="text-sm font-bold uppercase tracking-widest text-foreground mb-2">Correo electrónico</h2>
                   <a href="mailto:atencion.cabal@gmail.com" className="text-lg text-muted-foreground hover:text-accent transition-colors">
                     atencion.cabal@gmail.com
                   </a>
                 </div>
                 
                 <div>
-                  <h3 className="text-sm font-bold uppercase tracking-widest text-foreground mb-2">Dirección</h3>
+                  <h2 className="text-sm font-bold uppercase tracking-widest text-foreground mb-2">Dirección</h2>
                   <address className="not-italic text-lg text-muted-foreground">
                     CABAL Eventos<br/>
                     Verónica Díaz López<br/>
                     Calle Matías Ramos #560, C.P. 25718<br/>
-                    Coahuila, México
+                    Monclova, Coahuila, México
                   </address>
                 </div>
                 

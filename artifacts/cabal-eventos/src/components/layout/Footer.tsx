@@ -12,6 +12,8 @@ export function Footer() {
               src={logoWordmark}
               alt="CABAL Eventos"
               className="h-8 mb-6 object-contain filter invert opacity-90"
+              width={441}
+              height={76}
             />
             <p className="text-[#A3A3A3] text-sm md:text-base font-serif max-w-xs mb-8">
               Planeación, organización, coordinación y producción de eventos sociales y corporativos.
@@ -19,16 +21,16 @@ export function Footer() {
           </div>
 
           <div className="md:col-span-4 flex flex-col md:items-center">
-            <h4 className="text-xs uppercase tracking-widest font-bold mb-6 text-[#C5A880]">Contacto</h4>
+            <h2 className="text-xs uppercase tracking-widest font-bold mb-6 text-[#C5A880]">Contacto</h2>
             <address className="not-italic text-sm text-[#A3A3A3] space-y-3 flex flex-col md:items-center text-left md:text-center">
-              <p>Calle Matías Ramos #560, C.P. 25718<br/>Coahuila, México</p>
+              <p>Calle Matías Ramos #560, C.P. 25718<br/>Monclova, Coahuila, México</p>
               <a href="tel:+528662809690" className="hover:text-white transition-colors block">866 280 9690</a>
               <a href="mailto:atencion.cabal@gmail.com" className="hover:text-white transition-colors block">atencion.cabal@gmail.com</a>
             </address>
           </div>
 
           <div className="md:col-span-4 flex flex-col md:items-end">
-            <h4 className="text-xs uppercase tracking-widest font-bold mb-6 text-[#C5A880]">Navegación</h4>
+            <h2 className="text-xs uppercase tracking-widest font-bold mb-6 text-[#C5A880]">Navegación</h2>
             <ul className="space-y-3 text-sm text-[#A3A3A3] flex flex-col md:items-end text-left md:text-right">
               <li><Link href="/" className="hover:text-white transition-colors">Inicio</Link></li>
               <li><Link href="/servicios" className="hover:text-white transition-colors">Servicios</Link></li>
