@@ -1,0 +1,76 @@
+Haz únicamente estos cambios de contenido en el sitio de CABAL Eventos.
+
+IMPORTANTE:
+No cambies diseño.
+No cambies layout.
+No cambies imágenes.
+No cambies tipografías.
+No cambies metadata.
+No cambies navegación.
+No agregues nuevas secciones.
+No reescribas otros textos.
+No modifiques funcionalidades.
+
+CAMBIO 1 — CORREO
+
+Reemplaza en todo el sitio:
+
+atencion.cabal@gmail.com
+
+por:
+
+contacto@cabaleventos.mx
+
+Hazlo en todas las apariciones relevantes, incluyendo:
+- Contacto
+- Footer
+- Aviso de Privacidad
+- Términos y Condiciones
+- enlaces mailto:
+- cualquier otra aparición visible o funcional
+
+Verifica que todos los enlaces de correo utilicen:
+
+mailto:contacto@cabaleventos.mx
+
+
+CAMBIO 2 — NOMBRE DE VERÓNICA EN DIRECCIÓN / FOOTER
+
+Elimina “Verónica Díaz López” únicamente de los bloques donde aparece asociado a la dirección física o información general de contacto.
+
+En Contacto y Footer, la información institucional debe quedar así:
+
+CABAL Eventos
+Calle Matías Ramos #560
+C.P. 25718, Monclova, Coahuila, México
+866 280 9690
+contacto@cabaleventos.mx
+
+No mostrar “Verónica Díaz López” entre CABAL Eventos y la dirección.
+
+IMPORTANTE:
+NO elimines a Verónica Díaz López de:
+- la página Nosotros
+- su sección personal
+- Aviso de Privacidad cuando aparece como responsable/titular
+- cualquier contexto donde se explique correctamente su relación con CABAL
+
+Sólo quitar su nombre de los bloques de dirección/contacto general y footer.
+
+
+VALIDACIÓN FINAL
+
+Después de hacer los cambios:
+
+1. Busca en todo el proyecto “atencion.cabal@gmail.com” y confirma que ya no exista ninguna aparición.
+2. Confirma que “contacto@cabaleventos.mx” aparezca correctamente donde corresponde.
+3. Confirma que Verónica Díaz López ya no aparezca dentro del bloque de dirección en Contacto ni en Footer.
+4. Confirma que siga apareciendo correctamente en Nosotros y Aviso de Privacidad.
+5. Corre typecheck/build.
+6. No hagas ningún otro cambio.
+
+Al terminar responde únicamente:
+- qué cambiaste,
+- dónde se cambió,
+- confirmación de typecheck/build,
+- si queda algo por republicar.

@@ -261,7 +261,7 @@ export default function Home() {
                 Contactar por WhatsApp
               </Button>
             </a>
-            <a href="mailto:atencion.cabal@gmail.com" data-testid="link-home-correo" className="uppercase text-xs tracking-widest font-bold text-[#C5A880] hover:text-[#F9F6F0] transition-colors border-b border-transparent hover:border-[#F9F6F0] pb-1">
+            <a href="mailto:contacto@cabaleventos.mx" data-testid="link-home-correo" className="uppercase text-xs tracking-widest font-bold text-[#C5A880] hover:text-[#F9F6F0] transition-colors border-b border-transparent hover:border-[#F9F6F0] pb-1">
               Enviar correo
             </a>
           </div>

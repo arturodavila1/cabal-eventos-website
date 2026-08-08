@@ -30,8 +30,8 @@ export default function Contacto() {
                 
                 <div>
                   <h2 className="text-sm font-bold uppercase tracking-widest text-foreground mb-2">Correo electrónico</h2>
-                  <a href="mailto:atencion.cabal@gmail.com" className="text-lg text-muted-foreground hover:text-accent transition-colors">
-                    atencion.cabal@gmail.com
+                  <a href="mailto:contacto@cabaleventos.mx" className="text-lg text-muted-foreground hover:text-accent transition-colors">
+                    contacto@cabaleventos.mx
                   </a>
                 </div>
                 
@@ -39,7 +39,6 @@ export default function Contacto() {
                   <h2 className="text-sm font-bold uppercase tracking-widest text-foreground mb-2">Dirección</h2>
                   <address className="not-italic text-lg text-muted-foreground">
                     CABAL Eventos<br/>
-                    Verónica Díaz López<br/>
                     Calle Matías Ramos #560, C.P. 25718<br/>
                     Monclova, Coahuila, México<br/>
                     cabaleventos.mx
@@ -82,7 +81,7 @@ export default function Contacto() {
                 <span className="h-px bg-border flex-1"></span>
               </div>
               
-              <a href="mailto:atencion.cabal@gmail.com" className="w-full" data-testid="link-contacto-email-btn">
+              <a href="mailto:contacto@cabaleventos.mx" className="w-full" data-testid="link-contacto-email-btn">
                 <Button variant="outline" size="lg" className="w-full rounded-none h-14 text-base tracking-widest bg-transparent">
                   Enviar correo electrónico
                 </Button>

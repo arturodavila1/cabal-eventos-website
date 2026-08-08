@@ -52,7 +52,7 @@ export const terminosCondicionesContent = {
     {
       heading: "Contacto",
       paragraphs: [
-        "Para cualquier duda relacionada con estos términos y condiciones, puedes contactarnos en atencion.cabal@gmail.com o al 866 280 9690. Nuestro domicilio es Calle Matías Ramos #560, C.P. 25718, Monclova, Coahuila, México.",
+        "Para cualquier duda relacionada con estos términos y condiciones, puedes contactarnos en contacto@cabaleventos.mx o al 866 280 9690. Nuestro domicilio es Calle Matías Ramos #560, C.P. 25718, Monclova, Coahuila, México.",
       ],
     },
   ],

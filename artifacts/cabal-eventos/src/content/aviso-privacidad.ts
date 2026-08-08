@@ -38,7 +38,7 @@ export const avisoPrivacidadContent = {
       heading: "Medios de contacto",
       paragraphs: ["Puedes contactarnos a través de:"],
       list: [
-        "Correo electrónico: atencion.cabal@gmail.com",
+        "Correo electrónico: contacto@cabaleventos.mx",
         "Teléfono / WhatsApp: 866 280 9690",
         "Sitio web: cabaleventos.mx",
       ],
@@ -46,7 +46,7 @@ export const avisoPrivacidadContent = {
     {
       heading: "Derechos ARCO",
       paragraphs: [
-        "Tienes derecho a acceder, rectificar, cancelar u oponerte al tratamiento de tus datos personales (derechos ARCO), así como a revocar el consentimiento que en su caso nos hayas otorgado. Para ejercer cualquiera de estos derechos, puedes escribirnos al correo atencion.cabal@gmail.com indicando tu nombre y la solicitud correspondiente.",
+        "Tienes derecho a acceder, rectificar, cancelar u oponerte al tratamiento de tus datos personales (derechos ARCO), así como a revocar el consentimiento que en su caso nos hayas otorgado. Para ejercer cualquiera de estos derechos, puedes escribirnos al correo contacto@cabaleventos.mx indicando tu nombre y la solicitud correspondiente.",
       ],
     },
     {

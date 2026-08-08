@@ -128,7 +128,7 @@ export function Navbar() {
             
             <div className="text-center text-sm text-muted-foreground pb-8">
               <p>CABAL Eventos</p>
-              <a href="mailto:atencion.cabal@gmail.com" className="block mt-2">atencion.cabal@gmail.com</a>
+              <a href="mailto:contacto@cabaleventos.mx" className="block mt-2">contacto@cabaleventos.mx</a>
             </div>
           </div>
         )}
