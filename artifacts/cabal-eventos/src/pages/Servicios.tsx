@@ -111,50 +111,6 @@ export default function Servicios() {
         </div>
       </section>
 
-      {/* Cómo trabajamos */}
-      <section className="py-24 md:py-32 bg-background border-t border-border">
-        <div className="container mx-auto px-6 max-w-7xl">
-          <div className="max-w-3xl mb-16 md:mb-20">
-            <span className="text-xs uppercase tracking-widest font-bold text-accent mb-5 block">Cómo trabajamos</span>
-            <h2 className="text-3xl md:text-5xl font-serif mb-6">De la idea al día del evento.</h2>
-            <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl">
-              Cada evento parte de una idea. CABAL ayuda a darle estructura, coordinar sus elementos y llevarla hasta la ejecución.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12">
-            <div className="border-t border-border pt-5">
-              <span className="text-4xl md:text-5xl font-serif text-muted-foreground/40 block mb-6">01</span>
-              <h3 className="text-xl font-serif mb-3">Entendemos</h3>
-              <p className="text-muted-foreground text-sm leading-relaxed">
-                Conocemos el tipo de evento, lo que buscas lograr y las necesidades principales.
-              </p>
-            </div>
-            <div className="border-t border-border pt-5">
-              <span className="text-4xl md:text-5xl font-serif text-muted-foreground/40 block mb-6">02</span>
-              <h3 className="text-xl font-serif mb-3">Planeamos</h3>
-              <p className="text-muted-foreground text-sm leading-relaxed">
-                Organizamos los elementos necesarios para convertir la idea en un plan claro.
-              </p>
-            </div>
-            <div className="border-t border-border pt-5">
-              <span className="text-4xl md:text-5xl font-serif text-muted-foreground/40 block mb-6">03</span>
-              <h3 className="text-xl font-serif mb-3">Coordinamos</h3>
-              <p className="text-muted-foreground text-sm leading-relaxed">
-                Damos seguimiento a tiempos, proveedores, montaje y detalles previos al evento.
-              </p>
-            </div>
-            <div className="border-t border-border pt-5">
-              <span className="text-4xl md:text-5xl font-serif text-muted-foreground/40 block mb-6">04</span>
-              <h3 className="text-xl font-serif mb-3">Ejecutamos</h3>
-              <p className="text-muted-foreground text-sm leading-relaxed">
-                Coordinamos la operación para que cada elemento suceda conforme a lo planeado.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* CTA */}
       <section className="py-32 bg-foreground text-background text-center">
         <div className="container mx-auto px-6 max-w-3xl">

@@ -1,0 +1,256 @@
+Actúa como Director Creativo Senior (Pentagram / Collins / Instrument / Basic Agency).
+
+NO rediseñes el sitio.
+
+NO agregues secciones nuevas.
+
+NO cambies fotografías.
+
+NO cambies identidad visual.
+
+NO cambies colores.
+
+NO cambies tipografías.
+
+NO cambies SEO, metadata, rutas, componentes globales, hero, footer, aviso de privacidad, términos, responsive ni funcionalidad.
+
+Tu trabajo NO es agregar contenido.
+
+Tu trabajo es EDITAR.
+
+El objetivo es que el sitio transmita más confianza, elegancia y claridad eliminando redundancia y reduciendo carga cognitiva.
+
+Piensa como un editor de una revista de lujo.
+
+Cada palabra debe justificar existir.
+
+Cada sección debe comunicar una sola idea.
+
+Menos texto = mejor.
+
+------------------------------------------------------------
+
+## 1. SERVICIOS
+
+Actualmente existe redundancia.
+
+Los cuatro pilares ya explican perfectamente cómo trabaja CABAL.
+
+Después existe otra sección que vuelve a explicar prácticamente el mismo proceso.
+
+Eso hace que la página se sienta más larga y menos segura.
+
+ELIMINA completamente la sección:
+
+"De la idea al día del evento"
+(o cualquier sección equivalente que vuelva a explicar el flujo).
+
+No reemplazarla.
+
+No crear otra.
+
+Mantener únicamente los cuatro pilares.
+
+------------------------------------------------------------
+
+## 2. CUATRO PILARES
+
+Reducir significativamente el copy.
+
+Cada pilar debe poder leerse en menos de tres segundos.
+
+Máximo una oración.
+
+Usar un tono elegante, editorial y directo.
+
+Ejemplo del nivel de síntesis esperado:
+
+Planeación
+
+Definimos las bases del evento.
+
+Organización
+
+Coordinamos tiempos, personas y proveedores.
+
+Coordinación
+
+Supervisamos que todo ocurra conforme al plan.
+
+Producción
+
+Ejecutamos cada detalle con precisión.
+
+No explicar demasiado.
+
+No justificar.
+
+No vender.
+
+Sólo transmitir claridad.
+
+------------------------------------------------------------
+
+## 3. CONTACTO
+
+La página actual contiene demasiado texto.
+
+El visitante ya decidió contactarnos.
+
+No necesita volver a convencerse.
+
+Eliminar cualquier copy redundante.
+
+Debe sentirse como la recepción de un hotel de lujo:
+
+calma,
+claridad,
+una sola acción.
+
+------------------------------------------------------------
+
+Mantener únicamente:
+
+# Hablemos de tu próximo evento.
+
+Cuéntanos qué estás planeando.
+
+Nada más.
+
+------------------------------------------------------------
+
+Después colocar directamente:
+
+BOTÓN PRINCIPAL
+
+Hablar por WhatsApp
+
+BOTÓN SECUNDARIO
+
+Enviar correo
+
+No explicar cuál es más rápido.
+
+No explicar cuándo usar cada uno.
+
+Los botones deben hablar por sí solos.
+
+------------------------------------------------------------
+
+Después mostrar únicamente:
+
+Teléfono
+
+Correo
+
+Dirección
+
+Dominio
+
+Sin texto introductorio.
+
+Sin párrafos.
+
+Sin explicaciones.
+
+------------------------------------------------------------
+
+## 4. JERARQUÍA
+
+Desktop:
+
+Título
+
+Texto corto
+
+WhatsApp
+
+Correo
+
+Datos de contacto
+
+Mobile:
+
+Título
+
+Texto corto
+
+WhatsApp
+
+Correo
+
+Datos
+
+El CTA siempre debe aparecer antes que la dirección.
+
+El visitante nunca debería hacer scroll para encontrar WhatsApp.
+
+------------------------------------------------------------
+
+## 5. TONO
+
+Eliminar cualquier frase que explique demasiado.
+
+Eliminar cualquier frase que repita una idea.
+
+Eliminar cualquier frase que pueda inferirse visualmente.
+
+Si dudas entre mantener una oración o eliminarla,
+
+elimínala.
+
+La página debe sentirse más premium precisamente porque dice menos.
+
+------------------------------------------------------------
+
+## 6. DISEÑO
+
+No modificar la identidad.
+
+Sólo ajustar espaciados si ayudan a que el contenido respire mejor.
+
+No agregar iconos.
+
+No agregar tarjetas.
+
+No agregar fondos nuevos.
+
+No agregar líneas decorativas.
+
+No agregar efectos.
+
+------------------------------------------------------------
+
+## 7. REVISIÓN FINAL
+
+Antes de terminar pregúntate:
+
+¿Esta página comunica más con menos palabras?
+
+¿El visitante entiende inmediatamente qué hacer?
+
+¿Cada sección comunica una sola idea?
+
+Si la respuesta no es sí, sigue simplificando.
+
+------------------------------------------------------------
+
+Al finalizar:
+
+• ejecutar typecheck
+
+• ejecutar build
+
+• revisar 375 px
+
+• revisar 768 px
+
+• revisar desktop
+
+• confirmar que no exista overflow
+
+• confirmar que Servicios ya no tenga redundancia
+
+• confirmar que Contacto tenga un solo flujo de decisión
+
+No hagas ningún otro cambio fuera de este alcance.
