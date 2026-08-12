@@ -1,0 +1,155 @@
+Realiza únicamente los siguientes ajustes de UX y copy. NO rediseñes el sitio, NO cambies la identidad visual, NO agregues nuevas secciones, NO modifiques fotografías, SEO, rutas, componentes globales, metadata ni responsive.
+
+Objetivo:
+Reducir la carga cognitiva. El sitio debe sentirse más editorial, premium y fácil de recorrer. Cada sección debe comunicar una sola idea.
+
+──────────────────────────────
+
+1. SERVICIOS
+
+La sección con los cuatro pilares actualmente contiene demasiado texto.
+
+Mantén exactamente los cuatro pilares actuales:
+
+01 Planeación
+02 Organización
+03 Coordinación
+04 Producción
+
+Reduce cada descripción a una sola oración corta (máximo 12–15 palabras).
+
+El objetivo NO es explicar todo el proceso.
+
+El objetivo es que el visitante comprenda el flujo en menos de 10 segundos.
+
+Ejemplo de longitud:
+
+Planeación
+Definimos la base del evento.
+
+Organización
+Coordinamos personas, tiempos y proveedores.
+
+Coordinación
+Supervisamos cada momento para que todo ocurra conforme al plan.
+
+Producción
+Ejecutamos el evento cuidando cada detalle.
+
+No agregues bullets.
+No agregues iconos.
+No agregues tarjetas.
+
+Mantén el estilo editorial.
+
+Si es posible, aumenta ligeramente el espacio entre columnas para que respiren mejor.
+
+──────────────────────────────
+
+2. CONTACTO
+
+Reducir la redundancia.
+
+Actualmente existen dos bloques que dicen prácticamente lo mismo.
+
+Mantén la estructura de dos columnas.
+
+Columna izquierda:
+
+Conservar únicamente:
+
+Título
+
+"Hablemos de tu próximo evento."
+
+Un párrafo breve:
+
+"Cuéntanos qué estás planeando. Nosotros te ayudamos a convertirlo en una experiencia bien ejecutada."
+
+Después:
+
+Teléfono
+
+Correo
+
+Dirección
+
+Nada más.
+
+Eliminar cualquier texto adicional.
+
+──────────────────────────────
+
+Columna derecha
+
+Conservar únicamente:
+
+Eyebrow
+
+TU PRÓXIMO EVENTO
+
+Título
+
+"Cuéntanos qué tienes en mente."
+
+Texto:
+
+"Comparte la fecha aproximada y el tipo de evento. Nosotros nos encargamos del resto."
+
+Eliminar completamente:
+
+"¿Prefieres escribirnos ahora?"
+
+"La forma más rápida..."
+
+Cualquier texto repetitivo.
+
+──────────────────────────────
+
+3. CTA
+
+WhatsApp debe ser claramente el CTA principal.
+
+Correo debe verse como una alternativa secundaria.
+
+No modificar colores ni branding.
+
+Sólo mejorar la jerarquía visual mediante espaciado y tamaño.
+
+──────────────────────────────
+
+4. IMPORTANTE
+
+No modificar:
+
+Hero.
+
+Galerías.
+
+Fotografías.
+
+Footer.
+
+SEO.
+
+Metadata.
+
+Componentes globales.
+
+Aviso de privacidad.
+
+Términos.
+
+Responsive.
+
+──────────────────────────────
+
+Al terminar:
+
+- ejecutar typecheck
+- ejecutar build
+- revisar desktop + tablet + móvil
+- confirmar que no exista overflow
+- confirmar que las dos secciones respiren mejor visualmente
+
+No hagas ningún otro cambio fuera de este alcance.

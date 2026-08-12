@@ -17,7 +17,7 @@ export default function Contacto() {
                 Hablemos de tu próximo evento.
               </h1>
               <p className="text-lg text-muted-foreground leading-relaxed mb-12">
-                Cuéntanos qué estás planeando, la fecha aproximada y el tipo de evento que tienes en mente. Estamos listos para comenzar a darle forma.
+                Cuéntanos qué estás planeando. Nosotros te ayudamos a convertirlo en una experiencia bien ejecutada.
               </p>
               
               <div className="space-y-8">
@@ -44,15 +44,6 @@ export default function Contacto() {
                     cabaleventos.mx
                   </address>
                 </div>
-                
-                <div className="pt-6 flex gap-6">
-                  <a href="https://www.instagram.com/cabal.eventos/" target="_blank" rel="noopener noreferrer" className="text-sm uppercase tracking-wider font-medium text-foreground hover:text-accent transition-colors">
-                    Instagram
-                  </a>
-                  <a href="https://www.facebook.com/cabaleventos.mx" target="_blank" rel="noopener noreferrer" className="text-sm uppercase tracking-wider font-medium text-foreground hover:text-accent transition-colors">
-                    Facebook
-                  </a>
-                </div>
               </div>
             </div>
             
@@ -62,34 +53,24 @@ export default function Contacto() {
                 <span className="text-xs uppercase tracking-widest font-bold text-accent mb-5 block">Tu próximo evento</span>
                 <h2 className="text-3xl md:text-4xl font-serif mb-5">Cuéntanos qué tienes en mente.</h2>
                 <p className="text-muted-foreground leading-relaxed text-sm max-w-md mx-auto">
-                  Compártenos la fecha, el tipo de evento y lo que tienes en mente. A partir de ahí podemos conocer tus necesidades y conversar sobre cómo apoyarte.
+                  Comparte la fecha aproximada y el tipo de evento. Nosotros nos encargamos del resto.
                 </p>
               </div>
-              <h2 className="text-2xl font-serif mb-4">¿Prefieres escribirnos ahora?</h2>
-              <p className="text-muted-foreground mb-10 text-sm">
-                La forma más rápida de obtener una respuesta sobre disponibilidad es a través de WhatsApp.
-              </p>
               
               <a 
                 href={whatsappUrl} 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="w-full mb-6"
+                className="w-full mb-8"
                 data-testid="link-contacto-whatsapp-btn"
               >
-                <Button size="lg" className="w-full rounded-none h-14 text-base tracking-widest">
+                <Button size="lg" className="w-full rounded-none h-16 text-sm tracking-widest">
                   Iniciar chat por WhatsApp
                 </Button>
               </a>
               
-              <div className="w-full flex items-center justify-center gap-4 mb-6 text-muted-foreground">
-                <span className="h-px bg-border flex-1"></span>
-                <span className="text-xs uppercase">o también</span>
-                <span className="h-px bg-border flex-1"></span>
-              </div>
-              
               <a href="mailto:contacto@cabaleventos.mx" className="w-full" data-testid="link-contacto-email-btn">
-                <Button variant="outline" size="lg" className="w-full rounded-none h-14 text-base tracking-widest bg-transparent">
+                <Button variant="outline" size="lg" className="w-full rounded-none h-12 text-sm tracking-widest bg-transparent">
                   Enviar correo electrónico
                 </Button>
               </a>

@@ -23,33 +23,33 @@ export default function Servicios() {
       <section className="py-20 bg-secondary/30">
         <div className="container mx-auto px-6">
           <h2 className="sr-only">Nuestro proceso de trabajo</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12 max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-12 gap-y-12 max-w-7xl mx-auto">
             <div className="border-l border-border pl-6">
               <span className="text-3xl font-serif text-muted-foreground/30 block mb-4">01</span>
               <h3 className="text-xl font-serif mb-3">Planeación</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">
-                Definimos las bases: necesidades, prioridades operativas, presupuesto estimado y la estructura general del evento antes de tomar decisiones de ejecución.
+                Definimos la base del evento.
               </p>
             </div>
             <div className="border-l border-border pl-6">
               <span className="text-3xl font-serif text-muted-foreground/30 block mb-4">02</span>
               <h3 className="text-xl font-serif mb-3">Organización</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">
-                Estructuramos el cronograma, gestionamos proveedores y ordenamos meticulosamente los elementos necesarios para llevar el evento de la idea a la realidad.
+                Coordinamos personas, tiempos y proveedores.
               </p>
             </div>
             <div className="border-l border-border pl-6">
               <span className="text-3xl font-serif text-muted-foreground/30 block mb-4">03</span>
               <h3 className="text-xl font-serif mb-3">Coordinación</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">
-                El día del evento, damos seguimiento a los diferentes participantes, proveedores y momentos del programa para que todo avance de forma organizada.
+                Supervisamos cada momento para que todo ocurra conforme al plan.
               </p>
             </div>
             <div className="border-l border-border pl-6">
               <span className="text-3xl font-serif text-muted-foreground/30 block mb-4">04</span>
               <h3 className="text-xl font-serif mb-3">Producción</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">
-                Integramos la logística con el diseño, cuidando el montaje, la ambientación y la ejecución técnica para materializar la experiencia visual y operativa planeada.
+                Ejecutamos el evento cuidando cada detalle.
               </p>
             </div>
           </div>
