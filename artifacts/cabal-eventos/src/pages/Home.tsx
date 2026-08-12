@@ -20,12 +20,12 @@ import g11 from "@/assets/images/gallery-11-gala.jpg";
 
 export default function Home() {
   const galleryItems = [
-    { src: g1, alt: "Montaje completo de evento al aire libre", width: 1600, height: 1066 },
+    { src: g1, alt: "Montaje completo de evento al aire libre", caption: "Montaje y decoración", width: 1600, height: 1066 },
     { src: g2, alt: "Mesa montada con arreglo floral y decoración", width: 1204, height: 1600 },
-    { src: g9, alt: "Pareja durante una celebración bajo una estructura de tela", width: 1200, height: 1600 },
+    { src: g9, alt: "Pareja durante una celebración bajo una estructura de tela", caption: "Evento social", width: 1200, height: 1600 },
     { src: g10, alt: "Pastel de bodas decorado con flores amarillas", width: 1200, height: 1600 },
     { src: g6, alt: "Mesa larga bajo carpa blanca con ambientación floral", width: 1204, height: 1600 },
-    { src: g5, alt: "Cócteles y servicio de bebidas durante un evento", width: 1204, height: 1600 },
+    { src: g5, alt: "Cócteles y servicio de bebidas durante un evento", caption: "Coordinación en sitio", width: 1204, height: 1600 },
     { src: g11, alt: "Producción de iluminación y montaje para un evento nocturno", width: 1285, height: 1600 },
   ];
 
@@ -157,7 +157,11 @@ export default function Home() {
       <section id="galeria" className="py-24 bg-background">
         <div className="container mx-auto px-6">
           <div className="text-center mb-16">
+            <span className="text-xs uppercase tracking-widest font-bold text-accent mb-5 block">Trabajo real</span>
             <h2 className="text-3xl md:text-4xl font-serif">Eventos que toman forma.</h2>
+            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mt-5">
+              Una selección de eventos, montajes y experiencias coordinadas por CABAL.
+            </p>
           </div>
           
           <div className="columns-1 sm:columns-2 lg:columns-3 gap-4 space-y-4">
@@ -171,6 +175,11 @@ export default function Home() {
                   height={item.height}
                   className="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105"
                 />
+                {item.caption && (
+                  <p className="pt-3 text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
+                    {item.caption}
+                  </p>
+                )}
               </div>
             ))}
           </div>

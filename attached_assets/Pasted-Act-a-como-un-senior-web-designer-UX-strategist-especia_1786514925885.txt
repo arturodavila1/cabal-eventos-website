@@ -1,0 +1,310 @@
+Actúa como un senior web designer + UX strategist especializado en sitios premium para eventos, hospitality y servicios creativos.
+
+Vas a trabajar sobre el sitio EXISTENTE de CABAL Eventos.
+
+IMPORTANTE:
+Este NO es un rediseño completo.
+No quiero cambiar la arquitectura general del sitio.
+No quiero cambiar la identidad visual.
+No quiero modificar el hero.
+No quiero reemplazar fotografías salvo que sea estrictamente necesario por layout.
+No quiero agregar páginas nuevas.
+No quiero introducir nuevas librerías o frameworks.
+No quiero reescribir todo el copy.
+No quiero otra ronda abierta de exploración creativa.
+
+El objetivo es hacer UNA ÚNICA PASADA de mejora para que el sitio se sienta más completo, premium y convincente, sin perder la estética editorial actual.
+
+El sitio ya funciona, está publicado y tiene dominio propio.
+
+REFERENCIAS DE DIRECCIÓN
+
+Toma como referencia conceptual, sin copiar:
+
+* carlosguillermo.com
+* theweddingplanner.mx
+* osvaldomartinez.com
+
+No copies layouts, textos, imágenes ni estilos literalmente.
+
+Extrae únicamente estos principios:
+
+1. Mostrar con claridad cómo es trabajar con la empresa.
+2. Hacer que el portafolio funcione como evidencia real, no sólo como decoración.
+3. Crear una transición clara entre conocer los servicios y ponerse en contacto.
+4. Mantener una presencia visual aspiracional y editorial.
+5. Priorizar fotografías reales y mucho espacio visual sobre bloques de texto.
+
+PRINCIPIO GENERAL
+
+El sitio actual ya comunica bien:
+
+* qué hace CABAL,
+* los tipos de eventos,
+* quién dirige CABAL,
+* cómo contactar.
+
+Lo que falta es conectar mejor la historia:
+
+QUÉ HACEMOS
+→ CÓMO TRABAJAMOS
+→ TRABAJO REAL
+→ QUIÉN ESTÁ DETRÁS
+→ CÓMO EMPEZAR
+
+Haz solamente los siguientes 3 cambios.
+
+⸻
+
+CAMBIO 1 — SERVICIOS
+
+Agregar sección: “De la idea al día del evento”
+
+Ubicación:
+En la página Servicios, después de explicar los servicios principales y antes del CTA final.
+
+Eyebrow:
+CÓMO TRABAJAMOS
+
+Headline:
+De la idea al día del evento.
+
+Intro breve:
+Cada evento parte de una idea. CABAL ayuda a darle estructura, coordinar sus elementos y llevarla hasta la ejecución.
+
+Crear una secuencia de 4 etapas:
+
+01
+ENTENDEMOS
+
+Conocemos el tipo de evento, lo que buscas lograr y las necesidades principales.
+
+02
+PLANEAMOS
+
+Organizamos los elementos necesarios para convertir la idea en un plan claro.
+
+03
+COORDINAMOS
+
+Damos seguimiento a tiempos, proveedores, montaje y detalles previos al evento.
+
+04
+EJECUTAMOS
+
+Coordinamos la operación para que cada elemento suceda conforme a lo planeado.
+
+DIRECCIÓN VISUAL
+
+NO usar cuatro cards SaaS.
+
+Evitar:
+
+* tarjetas flotantes,
+* iconos grandes,
+* cajas redondeadas,
+* sombras,
+* fondos de colores distintos por paso.
+
+Diseñarlo de manera editorial y sofisticada.
+
+Opciones válidas:
+
+* números grandes 01–04,
+* líneas finas,
+* tipografía,
+* grid horizontal en desktop,
+* secuencia vertical elegante en mobile.
+
+Puede incluir una fotografía real de CABAL como contrapunto visual, pero no es obligatorio.
+
+Debe sentirse relacionado con eventos/editorial, no con una consultoría tecnológica.
+
+⸻
+
+CAMBIO 2 — HOME
+
+Hacer que la galería comunique “trabajo real”
+
+NO cambiar las fotografías actuales salvo que haya una razón de composición.
+
+Mantener el carácter visual de la galería.
+
+Revisar el encabezado actual de esa sección y convertirlo en una señal más clara de evidencia real.
+
+Usar:
+
+Eyebrow:
+TRABAJO REAL
+
+Headline:
+Eventos que toman forma.
+
+Supporting copy:
+Una selección de eventos, montajes y experiencias coordinadas por CABAL.
+
+Debajo o sobre algunas fotografías, integrar etiquetas MUY discretas cuando visualmente funcione:
+
+* Evento social
+* Evento corporativo
+* Montaje y decoración
+* Coordinación en sitio
+
+IMPORTANTE:
+
+No afirmar:
+
+* nombres de clientes,
+* cifras,
+* resultados,
+* ciudades específicas,
+* tamaño de eventos,
+* premios,
+* años de experiencia,
+    si esa información no está confirmada.
+
+Las etiquetas deben sentirse como captions editoriales, no como badges.
+
+No colocar texto sobre todas las fotografías si genera ruido visual.
+
+El objetivo es que las imágenes dejen de sentirse como una galería genérica y funcionen como evidencia del tipo de trabajo que realiza CABAL.
+
+⸻
+
+CAMBIO 3 — CONTACTO
+
+Mejorar la transición al CTA
+
+En la página Contacto, antes del CTA principal de WhatsApp, agregar un pequeño bloque editorial.
+
+Eyebrow:
+TU PRÓXIMO EVENTO
+
+Headline:
+Cuéntanos qué tienes en mente.
+
+Copy:
+Compártenos la fecha, el tipo de evento y lo que tienes en mente. A partir de ahí podemos conocer tus necesidades y conversar sobre cómo apoyarte.
+
+Mantener el CTA existente hacia WhatsApp.
+
+No agregar formulario.
+No agregar nuevos campos.
+No agregar procesos artificiales.
+
+La intención es reducir la incertidumbre del visitante sobre qué debe decir cuando se pone en contacto.
+
+⸻
+
+ESTILO VISUAL
+
+Mantener la estética existente:
+
+* editorial,
+* cálida,
+* marfil,
+* carbón,
+* arena,
+* dorado apagado muy limitado,
+* serif elegante + sans serif limpia,
+* fotografía protagonista.
+
+La mejora debe sentirse premium por:
+
+* composición,
+* escala,
+* ritmo,
+* tipografía,
+* espacio negativo,
+* fotografía.
+
+NO por agregar más elementos.
+
+Evitar:
+
+* gradientes,
+* glassmorphism,
+* efectos llamativos,
+* scroll animations innecesarias,
+* sliders,
+* carousels,
+* exceso de hover effects,
+* iconografía genérica,
+* cards,
+* apariencia de landing page SaaS.
+
+⸻
+
+RESPONSIVE
+
+Estas secciones deben funcionar perfectamente en:
+
+* 375 px
+* 768 px
+* desktop
+
+En móvil:
+
+* mantener jerarquía tipográfica,
+* evitar números o títulos demasiado grandes,
+* no crear scroll horizontal,
+* captions legibles,
+* buen espacio entre etapas,
+* CTA claramente visible.
+
+⸻
+
+COPY
+
+No reescribas otros textos del sitio.
+
+No cambies:
+
+* Hero.
+* Frase “Eventos pensados de principio a fin.”
+* Presentación principal de Verónica.
+* Información institucional.
+* Datos de contacto.
+* Aviso de Privacidad.
+* Términos y Condiciones.
+* Meta verification tag.
+* SEO/meta/canonical.
+* Rutas.
+
+No inventes información adicional.
+
+⸻
+
+REGLA DE ITERACIÓN
+
+Esta es una mejora de cierre.
+
+No debes realizar una reinterpretación completa del sitio ni seguir optimizando otras secciones por iniciativa propia.
+
+Si detectas otra oportunidad de mejora:
+NO la implementes.
+
+Al final únicamente repórtala como observación opcional.
+
+⸻
+
+VALIDACIÓN FINAL
+
+Después de implementar:
+
+1. Revisa visualmente Home, Servicios y Contacto.
+2. Revisa 375 px, 768 px y desktop.
+3. Confirma que no haya overflow.
+4. Confirma que las fotografías mantengan proporción.
+5. Confirma que el nuevo contenido no haga las páginas excesivamente largas.
+6. Corre typecheck/build.
+7. Revisa logs.
+8. No realices más cambios creativos.
+
+Al terminar responde con:
+
+A. Cambios implementados.
+B. Decisiones visuales tomadas.
+C. Confirmación de responsive.
+D. Confirmación de typecheck/build.
+E. Cualquier observación opcional que NO hayas implementado.

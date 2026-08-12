@@ -58,6 +58,13 @@ export default function Contacto() {
             
             {/* Action Card */}
             <div className="bg-secondary/30 p-8 md:p-12 border border-border flex flex-col justify-center items-center text-center">
+              <div className="w-full mb-10">
+                <span className="text-xs uppercase tracking-widest font-bold text-accent mb-5 block">Tu próximo evento</span>
+                <h2 className="text-3xl md:text-4xl font-serif mb-5">Cuéntanos qué tienes en mente.</h2>
+                <p className="text-muted-foreground leading-relaxed text-sm max-w-md mx-auto">
+                  Compártenos la fecha, el tipo de evento y lo que tienes en mente. A partir de ahí podemos conocer tus necesidades y conversar sobre cómo apoyarte.
+                </p>
+              </div>
               <h2 className="text-2xl font-serif mb-4">¿Prefieres escribirnos ahora?</h2>
               <p className="text-muted-foreground mb-10 text-sm">
                 La forma más rápida de obtener una respuesta sobre disponibilidad es a través de WhatsApp.
