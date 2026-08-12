@@ -66,10 +66,6 @@ export default function Contacto() {
                   </address>
                 </div>
 
-                <div>
-                  <h2 className="text-sm font-bold uppercase tracking-widest text-foreground mb-2">Dominio</h2>
-                  <span className="text-lg text-muted-foreground">cabaleventos.mx</span>
-                </div>
               </div>
             </div>
 
