@@ -1,4 +1,3 @@
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Toaster } from '@/components/ui/toaster';
@@ -12,8 +11,6 @@ import Nosotros from '@/pages/Nosotros';
 import Contacto from '@/pages/Contacto';
 import AvisoPrivacidad from '@/pages/AvisoPrivacidad';
 import TerminosCondiciones from '@/pages/TerminosCondiciones';
-
-const queryClient = new QueryClient();
 
 function Router() {
   return (
@@ -31,16 +28,14 @@ function Router() {
 
 function App() {
   return (
-    <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, '')}>
-          <Router />
-        </WouterRouter>
-        <Toaster />
-        <Analytics />
-        <SpeedInsights />
-      </TooltipProvider>
-    </QueryClientProvider>
+    <TooltipProvider>
+      <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, '')}>
+        <Router />
+      </WouterRouter>
+      <Toaster />
+      <Analytics />
+      <SpeedInsights />
+    </TooltipProvider>
   );
 }
 

@@ -4,6 +4,7 @@ import { Link } from "wouter";
 
 // Assets
 import heroImg from "@/assets/images/hero-montaje.webp";
+import heroImgMobile from "@/assets/images/hero-montaje-mobile.webp";
 import socialesImg from "@/assets/images/sociales-mariachi.webp";
 import corpImg1 from "@/assets/images/corporativo-hyundai.webp";
 import veronicaImg from "@/assets/images/veronica-portrait.webp";
@@ -40,6 +41,8 @@ export default function Home() {
         <div className="absolute inset-0 z-0">
           <img
             src={heroImg}
+            srcSet={`${heroImgMobile} 800w, ${heroImg} 1440w`}
+            sizes="100vw"
             alt="Montaje de evento"
             className="w-full h-full object-cover"
             loading="eager"
