@@ -1,7 +1,7 @@
 import { PageWrapper } from "@/components/layout/PageWrapper";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
-import socialesImg from "@/assets/images/gallery-7-ceremonia-bn.jpg";
+import socialesImg from "@/assets/images/gallery-7-ceremonia-bn.webp";
 
 export default function Servicios() {
   return (

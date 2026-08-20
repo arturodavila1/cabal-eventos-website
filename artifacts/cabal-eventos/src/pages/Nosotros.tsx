@@ -1,6 +1,6 @@
 import { PageWrapper } from "@/components/layout/PageWrapper";
-import veronicaPortrait from "@/assets/images/veronica-portrait.jpg";
-import equipoCabal from "@/assets/images/equipo-cabal.jpg";
+import veronicaPortrait from "@/assets/images/veronica-portrait.webp";
+import equipoCabal from "@/assets/images/equipo-cabal.webp";
 
 export default function Nosotros() {
   return (
