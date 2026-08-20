@@ -251,6 +251,46 @@ export default function Home() {
         </div>
       </section>
 
+      {/* 6.5 TESTIMONIOS */}
+      <section className="py-24 bg-background">
+        <div className="container mx-auto px-6">
+          <div className="text-center mb-16">
+            <span className="text-xs uppercase tracking-widest font-bold text-accent mb-5 block">Testimonios</span>
+            <h2 className="text-3xl md:text-4xl font-serif">Lo que dicen nuestros clientes.</h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-14 max-w-5xl mx-auto">
+            <figure className="flex flex-col border-t border-border pt-8">
+              <p className="font-serif text-3xl text-accent leading-none mb-4" aria-hidden="true">&ldquo;</p>
+              <blockquote className="text-foreground/90 leading-relaxed">
+                Estuvo al tiro con todo y con super buena actitud siempre... se encargo 100% de hablar con los proveedores. Sin ella no hubiera disfrutado igual.
+              </blockquote>
+            </figure>
+
+            <figure className="flex flex-col border-t border-border pt-8">
+              <p className="font-serif text-3xl text-accent leading-none mb-4" aria-hidden="true">&ldquo;</p>
+              <blockquote className="text-foreground/90 leading-relaxed">
+                Muchas gracias a Ti por todo tu apoyo, primero con temas de limpieza, permisos, llamada al alcalde, museo, en todo corazón!! Mil mil gracias. Y con la torna que bárbara primero felicitarte por tu equipo de trabajo y por tus muchachos del continental Supper bien presentados y todo atendido muy muy bien !! Muchísimas gracias corazón, por siempre estar atentísima en todo y resolviendo todo!! Dios te bendiga y vas a llegar muy lejos corazón en lo que haces ... espero en Dios poder coincidir en otra cosa y me llevo momentos Supper hermosos contigo.
+              </blockquote>
+            </figure>
+
+            <figure className="flex flex-col border-t border-border pt-8">
+              <p className="font-serif text-3xl text-accent leading-none mb-4" aria-hidden="true">&ldquo;</p>
+              <blockquote className="text-foreground/90 leading-relaxed">
+                Su amabilidad, eficiencia y profesionalismo hicieron que nuestra experiencia fuera inolvidable. Su atención a cada detalle fue fundamental.
+              </blockquote>
+            </figure>
+
+            <figure className="flex flex-col border-t border-border pt-8">
+              <p className="font-serif text-3xl text-accent leading-none mb-4" aria-hidden="true">&ldquo;</p>
+              <blockquote className="text-foreground/90 leading-relaxed">
+                CABAL va que vuela pa las grandes ligas. Recomendación 100/100.
+              </blockquote>
+            </figure>
+          </div>
+        </div>
+      </section>
+
       {/* 7. CTA FINAL */}
       <section className="py-32 bg-foreground text-background text-center">
         <div className="container mx-auto px-6 max-w-3xl">
