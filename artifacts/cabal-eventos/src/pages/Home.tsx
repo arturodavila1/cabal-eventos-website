@@ -17,14 +17,18 @@ import g6 from "@/assets/images/gallery-6-carpa-blanca.jpg";
 import g9 from "@/assets/images/gallery-9-beso-bn.jpg";
 import g10 from "@/assets/images/gallery-10-pastel.jpg";
 import g11 from "@/assets/images/gallery-11-gala.jpg";
+import g12 from "@/assets/images/gallery-12-familia-bn.jpg";
+import g13 from "@/assets/images/gallery-13-velas-girasoles.jpg";
 
 export default function Home() {
   const galleryItems = [
     { src: g1, alt: "Montaje completo de evento al aire libre", caption: "Montaje y decoración", width: 1600, height: 1066 },
     { src: g2, alt: "Mesa montada con arreglo floral y decoración", width: 1204, height: 1600 },
-    { src: g9, alt: "Pareja durante una celebración bajo una estructura de tela", caption: "Evento social", width: 1200, height: 1600 },
-    { src: g10, alt: "Pastel de bodas decorado con flores amarillas", width: 1200, height: 1600 },
+    { src: g12, alt: "Familia y amigos reunidos durante una celebración temática", width: 1600, height: 1066 },
     { src: g6, alt: "Mesa larga bajo carpa blanca con ambientación floral", width: 1204, height: 1600 },
+    { src: g13, alt: "Detalle de mesa con velas, girasoles y elementos rústicos", width: 1421, height: 1895 },
+    { src: g10, alt: "Pastel de bodas decorado con flores amarillas", width: 1200, height: 1600 },
+    { src: g9, alt: "Pareja durante una celebración bajo una estructura de tela", caption: "Evento social", width: 1200, height: 1600 },
     { src: g5, alt: "Cócteles y servicio de bebidas durante un evento", caption: "Coordinación en sitio", width: 1204, height: 1600 },
     { src: g11, alt: "Producción de iluminación y montaje para un evento nocturno", width: 1285, height: 1600 },
   ];
@@ -96,11 +100,11 @@ export default function Home() {
             <div className="aspect-[4/5] overflow-hidden sm:mt-12">
               <img
                 src={introImg2}
-                alt="Mesa preparada para una cena de evento"
+                alt="Centro de mesa floral bajo carpa en un evento"
                 className="w-full h-full object-cover"
                 loading="lazy"
                 width={1080}
-                height={1440}
+                height={1435}
               />
             </div>
           </div>
