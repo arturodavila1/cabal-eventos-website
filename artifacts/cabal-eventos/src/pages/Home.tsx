@@ -270,7 +270,7 @@ export default function Home() {
             <figure className="flex flex-col border-t border-border pt-8">
               <p className="font-serif text-3xl text-accent leading-none mb-4" aria-hidden="true">&ldquo;</p>
               <blockquote className="text-foreground/90 leading-relaxed">
-                Estuvo al tiro con todo y con super buena actitud siempre... se encargo 100% de hablar con los proveedores. Sin ella no hubiera disfrutado igual.
+                Estuvo al tiro con todo y con super buena actitud siempre. Se encargó 100% de hablar con los proveedores. De verdad sin Vero no hubiera disfrutado igual.
               </blockquote>
             </figure>
 
@@ -284,14 +284,14 @@ export default function Home() {
             <figure className="flex flex-col border-t border-border pt-8">
               <p className="font-serif text-3xl text-accent leading-none mb-4" aria-hidden="true">&ldquo;</p>
               <blockquote className="text-foreground/90 leading-relaxed">
-                Su amabilidad, eficiencia y profesionalismo hicieron que nuestra experiencia fuera inolvidable. Su atención a cada detalle fue fundamental.
+                Vero, yo también quiero agradecer por su servicio, fue verdaderamente excepcional. Su amabilidad, eficiencia y profesionalismo hicieron que nuestra experiencia fuera inolvidable, no se diga, su atención a cada detalle fueron fundamentales para que nuestra estancia y la de los invitados fuera inolvidable, por siempre gracias!!
               </blockquote>
             </figure>
 
             <figure className="flex flex-col border-t border-border pt-8">
               <p className="font-serif text-3xl text-accent leading-none mb-4" aria-hidden="true">&ldquo;</p>
               <blockquote className="text-foreground/90 leading-relaxed">
-                CABAL va que vuela pa las grandes ligas. Recomendación 100/100.
+                CABAL va que vuela pa las grandes ligas!! De mí te acuerdas. Recomendación 100/100.
               </blockquote>
             </figure>
           </div>
