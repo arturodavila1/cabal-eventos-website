@@ -6,17 +6,41 @@ declare global {
   }
 }
 
+const title = "Comparte tu experiencia | CABAL Eventos";
+const description = "Nos encantaría conocer tu experiencia.";
+const pageUrl = "https://cabaleventos.mx/testimonio";
+
 export default function Testimonio() {
   useEffect(() => {
-    document.title = "Testimonio | CABAL Eventos";
+    document.title = title;
 
-    let robotsMeta = document.head.querySelector<HTMLMetaElement>('meta[name="robots"]');
-    if (!robotsMeta) {
-      robotsMeta = document.createElement("meta");
-      robotsMeta.name = "robots";
-      document.head.appendChild(robotsMeta);
-    }
-    robotsMeta.content = "noindex, nofollow";
+    const setMeta = (selector: string, attribute: "name" | "property", content: string) => {
+      let element = document.head.querySelector<HTMLMetaElement>(selector);
+      if (!element) {
+        element = document.createElement("meta");
+        element.setAttribute(attribute, selector.split('"')[1]);
+        document.head.appendChild(element);
+      }
+      element.content = content;
+    };
+    const setLink = (rel: string, href: string) => {
+      let element = document.head.querySelector<HTMLLinkElement>(`link[rel="${rel}"]`);
+      if (!element) {
+        element = document.createElement("link");
+        element.rel = rel;
+        document.head.appendChild(element);
+      }
+      element.href = href;
+    };
+
+    setMeta('meta[name="description"]', "name", description);
+    setMeta('meta[name="robots"]', "name", "noindex, nofollow");
+    setMeta('meta[property="og:title"]', "property", title);
+    setMeta('meta[property="og:description"]', "property", description);
+    setMeta('meta[property="og:url"]', "property", pageUrl);
+    setMeta('meta[name="twitter:title"]', "name", title);
+    setMeta('meta[name="twitter:description"]', "name", description);
+    setLink("canonical", pageUrl);
 
     const previousBodyOverflow = document.body.style.overflow;
     const previousHtmlOverflow = document.documentElement.style.overflow;
