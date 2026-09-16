@@ -11,6 +11,8 @@ import Nosotros from '@/pages/Nosotros';
 import Contacto from '@/pages/Contacto';
 import AvisoPrivacidad from '@/pages/AvisoPrivacidad';
 import TerminosCondiciones from '@/pages/TerminosCondiciones';
+import Retroalimentacion from '@/pages/Retroalimentacion';
+import Testimonio from '@/pages/Testimonio';
 
 function Router() {
   return (
@@ -21,6 +23,8 @@ function Router() {
       <Route path="/contacto" component={Contacto} />
       <Route path="/aviso-de-privacidad" component={AvisoPrivacidad} />
       <Route path="/terminos-y-condiciones" component={TerminosCondiciones} />
+      <Route path="/retroalimentacion" component={Retroalimentacion} />
+      <Route path="/testimonio" component={Testimonio} />
       <Route component={NotFound} />
     </Switch>
   );
