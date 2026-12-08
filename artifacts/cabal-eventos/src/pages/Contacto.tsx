@@ -1,5 +1,6 @@
 import { PageWrapper } from "@/components/layout/PageWrapper";
 import { Button } from "@/components/ui/button";
+import { trackEvent } from "@/lib/analytics";
 
 export default function Contacto() {
   const whatsappUrl = "https://wa.me/528662809690?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20la%20planeaci%C3%B3n%20de%20un%20evento.";
@@ -22,6 +23,7 @@ export default function Contacto() {
               <div className="w-full max-w-md space-y-4">
                 <a
                   href={whatsappUrl}
+                  onClick={() => trackEvent("whatsapp_click")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full block"
@@ -32,7 +34,7 @@ export default function Contacto() {
                   </Button>
                 </a>
 
-                <a href="mailto:contacto@cabaleventos.mx" className="w-full block" data-testid="link-contacto-email-btn">
+                <a href="mailto:contacto@cabaleventos.mx" onClick={() => trackEvent("email_click")} className="w-full block" data-testid="link-contacto-email-btn">
                   <Button variant="outline" size="lg" className="w-full rounded-none h-12 text-sm tracking-widest bg-transparent">
                     Enviar correo
                   </Button>
@@ -45,14 +47,14 @@ export default function Contacto() {
               <div className="space-y-8">
                 <div>
                   <h2 className="text-sm font-bold uppercase tracking-widest text-foreground mb-2">Teléfono</h2>
-                  <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="text-lg text-muted-foreground hover:text-accent transition-colors">
+                  <a href={whatsappUrl} onClick={() => trackEvent("whatsapp_click")} target="_blank" rel="noopener noreferrer" className="text-lg text-muted-foreground hover:text-accent transition-colors">
                     866 280 9690
                   </a>
                 </div>
 
                 <div>
                   <h2 className="text-sm font-bold uppercase tracking-widest text-foreground mb-2">Correo</h2>
-                  <a href="mailto:contacto@cabaleventos.mx" className="text-lg text-muted-foreground hover:text-accent transition-colors">
+                  <a href="mailto:contacto@cabaleventos.mx" onClick={() => trackEvent("email_click")} className="text-lg text-muted-foreground hover:text-accent transition-colors">
                     contacto@cabaleventos.mx
                   </a>
                 </div>

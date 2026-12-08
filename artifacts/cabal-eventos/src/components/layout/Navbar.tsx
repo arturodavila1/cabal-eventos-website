@@ -1,4 +1,5 @@
 import { Link, useLocation } from "wouter";
+import { trackEvent } from "@/lib/analytics";
 import logoWordmark from "@/assets/images/logo-wordmark.png";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
@@ -128,7 +129,7 @@ export function Navbar() {
             
             <div className="text-center text-sm text-muted-foreground pb-8">
               <p>CABAL Eventos</p>
-              <a href="mailto:contacto@cabaleventos.mx" className="block mt-2">contacto@cabaleventos.mx</a>
+              <a href="mailto:contacto@cabaleventos.mx" onClick={() => trackEvent("email_click")} className="block mt-2">contacto@cabaleventos.mx</a>
             </div>
           </div>
         )}

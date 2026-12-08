@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { disableAnalytics, enableAnalytics, trackEvent, trackPageView, type AnalyticsConsent } from "@/lib/analytics";
+import { disableAnalytics, enableAnalytics, trackPageView, type AnalyticsConsent } from "@/lib/analytics";
 import { createContext, type ReactNode, useContext, useEffect, useMemo, useState } from "react";
 import { useLocation } from "wouter";
 
@@ -56,17 +56,5 @@ export function AnalyticsTracker() {
   useEffect(() => {
     if (consent === "granted") trackPageView(location.split("?")[0].split("#")[0]);
   }, [consent, location]);
-  useEffect(() => {
-    const handleClick = (event: MouseEvent) => {
-      if (consent !== "granted") return;
-      const link = (event.target as Element | null)?.closest<HTMLAnchorElement>("a[href]");
-      const href = link?.getAttribute("href")?.toLowerCase() ?? "";
-      if (href.startsWith("https://wa.me/") || href.startsWith("https://api.whatsapp.com/")) trackEvent("whatsapp_click");
-      else if (href.startsWith("tel:")) trackEvent("phone_click");
-      else if (href.startsWith("mailto:")) trackEvent("email_click");
-    };
-    document.addEventListener("click", handleClick, true);
-    return () => document.removeEventListener("click", handleClick, true);
-  }, [consent]);
   return null;
 }

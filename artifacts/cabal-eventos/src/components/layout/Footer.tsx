@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import logoWordmark from "@/assets/images/logo-wordmark.png";
 import { useAnalyticsConsent } from "@/components/analytics/AnalyticsConsent";
+import { trackEvent } from "@/lib/analytics";
 
 export function Footer() {
   const { openPreferences } = useAnalyticsConsent();
@@ -27,8 +28,8 @@ export function Footer() {
             <h2 className="text-xs uppercase tracking-widest font-bold mb-6 text-[#C5A880]">Contacto</h2>
             <address className="not-italic text-sm text-[#A3A3A3] space-y-3 flex flex-col md:items-center text-left md:text-center">
               <p>CABAL Eventos<br/>Calle Matías Ramos #560<br/>C.P. 25718, Monclova, Coahuila, México</p>
-              <a href="tel:+528662809690" className="hover:text-white transition-colors block">866 280 9690</a>
-              <a href="mailto:contacto@cabaleventos.mx" className="hover:text-white transition-colors block">contacto@cabaleventos.mx</a>
+              <a href="tel:+528662809690" onClick={() => trackEvent("phone_click")} className="hover:text-white transition-colors block">866 280 9690</a>
+              <a href="mailto:contacto@cabaleventos.mx" onClick={() => trackEvent("email_click")} className="hover:text-white transition-colors block">contacto@cabaleventos.mx</a>
               <p>cabaleventos.mx</p>
             </address>
           </div>

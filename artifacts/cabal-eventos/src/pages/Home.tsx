@@ -1,4 +1,5 @@
 import { PageWrapper } from "@/components/layout/PageWrapper";
+import { trackEvent } from "@/lib/analytics";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 
@@ -308,6 +309,7 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
             <a 
               href="https://wa.me/528662809690?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20la%20planeaci%C3%B3n%20de%20un%20evento."
+              onClick={() => trackEvent("whatsapp_click")}
               target="_blank" 
               rel="noopener noreferrer"
               className="w-full sm:w-auto"
@@ -317,7 +319,7 @@ export default function Home() {
                 Contactar por WhatsApp
               </Button>
             </a>
-            <a href="mailto:contacto@cabaleventos.mx" data-testid="link-home-correo" className="uppercase text-xs tracking-widest font-bold text-[#C5A880] hover:text-[#F9F6F0] transition-colors border-b border-transparent hover:border-[#F9F6F0] pb-1">
+            <a href="mailto:contacto@cabaleventos.mx" onClick={() => trackEvent("email_click")} data-testid="link-home-correo" className="uppercase text-xs tracking-widest font-bold text-[#C5A880] hover:text-[#F9F6F0] transition-colors border-b border-transparent hover:border-[#F9F6F0] pb-1">
               Enviar correo
             </a>
           </div>
