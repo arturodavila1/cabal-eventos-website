@@ -73,5 +73,5 @@ function sendPageView(pathname: string) {
 }
 
 export function trackEvent(eventName: "whatsapp_click" | "phone_click" | "email_click" | "generate_lead") {
-  gtag("event", eventName, { transport_type: "beacon" });
+  gtag("event", eventName, { send_to: GA_MEASUREMENT_ID, transport_type: "beacon" });
 }
