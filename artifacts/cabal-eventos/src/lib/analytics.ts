@@ -40,7 +40,7 @@ function ensureGoogleTagLoaded() {
 
 export function enableAnalytics() {
   window.dataLayer = window.dataLayer ?? [];
-  window.gtag = window.gtag ?? function gtagProxy(...args: unknown[]) { window.dataLayer?.push(args); };
+  window.gtag = window.gtag ?? function gtagProxy() { window.dataLayer?.push(arguments); };
   ensureGoogleTagLoaded();
   gtag("consent", "default", consentState("granted"));
   if (!configured) {
