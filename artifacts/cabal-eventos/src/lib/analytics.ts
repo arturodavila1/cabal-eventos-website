@@ -10,6 +10,7 @@ declare global {
 }
 
 let configured = false;
+let pendingPageView: string | null = null;
 
 function gtag(...args: unknown[]) {
   window.gtag?.(...args);
@@ -48,6 +49,10 @@ export function enableAnalytics() {
     configured = true;
   }
   gtag("consent", "update", consentState("granted"));
+  if (pendingPageView) {
+    sendPageView(pendingPageView);
+    pendingPageView = null;
+  }
 }
 
 export function disableAnalytics() {
@@ -56,6 +61,14 @@ export function disableAnalytics() {
 }
 
 export function trackPageView(pathname: string) {
+  if (!configured) {
+    pendingPageView = pathname;
+    return;
+  }
+  sendPageView(pathname);
+}
+
+function sendPageView(pathname: string) {
   gtag("event", "page_view", { page_path: pathname, page_location: window.location.origin + pathname });
 }
 
