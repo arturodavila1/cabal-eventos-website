@@ -1,7 +1,10 @@
 import { Link } from "wouter";
 import logoWordmark from "@/assets/images/logo-wordmark.png";
+import { useAnalyticsConsent } from "@/components/analytics/AnalyticsConsent";
 
 export function Footer() {
+  const { openPreferences } = useAnalyticsConsent();
+
   return (
     <footer className="bg-[#151515] text-[#F9F6F0] py-16 md:py-24" data-testid="section-footer">
       <div className="container mx-auto px-6 md:px-12">
@@ -59,6 +62,8 @@ export function Footer() {
             <Link href="/aviso-de-privacidad" className="hover:text-white transition-colors">Aviso de Privacidad</Link>
             <span>|</span>
             <Link href="/terminos-y-condiciones" className="hover:text-white transition-colors">Términos y Condiciones</Link>
+            <span>|</span>
+            <button type="button" onClick={openPreferences} className="hover:text-white transition-colors">Preferencias de medición</button>
           </div>
         </div>
       </div>

@@ -1,5 +1,6 @@
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
+import { AnalyticsConsentProvider, AnalyticsTracker } from '@/components/analytics/AnalyticsConsent';
 import { Toaster } from '@/components/ui/toaster';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import NotFound from '@/pages/not-found';
@@ -34,7 +35,10 @@ function App() {
   return (
     <TooltipProvider>
       <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, '')}>
-        <Router />
+        <AnalyticsConsentProvider>
+          <Router />
+          <AnalyticsTracker />
+        </AnalyticsConsentProvider>
       </WouterRouter>
       <Toaster />
       <Analytics />

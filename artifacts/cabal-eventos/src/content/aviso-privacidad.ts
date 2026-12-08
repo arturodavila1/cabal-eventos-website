@@ -3,7 +3,7 @@
 
 export const avisoPrivacidadContent = {
   title: "Aviso de Privacidad",
-  lastUpdated: "Última actualización: agosto de 2026",
+  lastUpdated: "Última actualización: diciembre de 2026",
   intro:
     "CABAL Eventos, bajo la responsabilidad de Verónica Díaz López (en adelante \"CABAL Eventos\" o \"el Responsable\"), con domicilio en Calle Matías Ramos #560, C.P. 25718, Monclova, Coahuila, México, es responsable del tratamiento de los datos personales que nos proporciones a través de este sitio web, en cumplimiento con la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.",
   sections: [
@@ -33,6 +33,14 @@ export const avisoPrivacidadContent = {
       ],
       afterList:
         "No utilizamos tus datos personales para fines distintos a los aquí descritos.",
+    },
+    {
+      heading: "Medición del sitio web",
+      paragraphs: [
+        "Con tu consentimiento, utilizamos Google Analytics 4 para obtener estadísticas agregadas sobre la navegación y el uso del sitio, como páginas visitadas e interacciones con los medios de contacto.",
+        "No enviamos a Google Analytics nombres, teléfonos, correos electrónicos, mensajes ni otros datos personales. La medición no se utiliza para personalización publicitaria ni para crear audiencias publicitarias.",
+        "Puedes aceptar, rechazar o modificar tu elección en cualquier momento desde el enlace “Preferencias de medición” disponible en el pie de página. Si rechazas o revocas tu consentimiento, no se cargarán nuevas mediciones de Google Analytics.",
+      ],
     },
     {
       heading: "Medios de contacto",
