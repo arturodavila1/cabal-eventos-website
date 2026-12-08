@@ -65,8 +65,8 @@ export function AnalyticsTracker() {
       else if (href.startsWith("tel:")) trackEvent("phone_click");
       else if (href.startsWith("mailto:")) trackEvent("email_click");
     };
-    document.addEventListener("click", handleClick);
-    return () => document.removeEventListener("click", handleClick);
+    document.addEventListener("click", handleClick, true);
+    return () => document.removeEventListener("click", handleClick, true);
   }, [consent]);
   return null;
 }
